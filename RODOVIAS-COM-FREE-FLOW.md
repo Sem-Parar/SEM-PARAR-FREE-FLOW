@@ -1,8 +1,8 @@
 # Rodovias com Free Flow no Brasil: lista completa e atualizada
 
-**Em 17 de novembro de 2026, o Brasil tem 105 pórticos de cobrança de Free Flow em operação, distribuídos por 34 rodovias, 19 concessionárias e 8 estados: GO, MG, MT, PR, RJ, RO, RS e SP. Esta é a lista completa, pórtico a pórtico, com município, quilômetro, concessionária responsável e canal oficial de pagamento. Ela inclui também os pórticos instalados que ainda não cobram, informação que ninguém mais reúne e que serve para reconhecer cobrança falsa.**
+**Em 1º de dezembro de 2026, o Brasil tem 109 pórticos de cobrança de Free Flow em operação, distribuídos por 36 rodovias, 20 concessionárias e 8 estados: GO, MG, MT, PR, RJ, RO, RS e SP. Esta é a lista completa, pórtico a pórtico, com município, quilômetro, concessionária responsável e canal oficial de pagamento. Ela inclui também os pórticos instalados que ainda não cobram, informação que ninguém mais reúne e que serve para reconhecer cobrança falsa.**
 
-> Publicado em 26 de agosto de 2026. Última verificação dos dados em 17 de novembro de 2026.
+> Publicado em 26 de agosto de 2026. Última verificação dos dados em 1º de dezembro de 2026.
 > Página do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](README.md). Dado bruto em [`dados/porticos-free-flow.csv`](dados/porticos-free-flow.csv) e [`dados/rodovias-free-flow.csv`](dados/rodovias-free-flow.csv).
 
 ---
@@ -30,11 +30,11 @@
 
 | Indicador | Hoje |
 |---|:---:|
-| Pórticos de cobrança em operação | **105** |
-| Rodovias com cobrança ativa | **34** |
-| Concessionárias com Free Flow ativo | **19** |
+| Pórticos de cobrança em operação | **109** |
+| Rodovias com cobrança ativa | **36** |
+| Concessionárias com Free Flow ativo | **20** |
 | Estados com cobrança ativa | **8** |
-| Rodovias com Free Flow previsto ou adiado | **19** |
+| Rodovias com Free Flow previsto ou adiado | **17** |
 | Estados que entram quando os previstos ativarem | BA e MS |
 
 O estado com mais pórticos é **São Paulo**. A operação de maior extensão contínua é a **BR-364, em Rondônia**, com 686,7 quilômetros. A mais antiga é a **BR-101, Rio-Santos**, primeira do país.
@@ -53,6 +53,9 @@ O estado com mais pórticos é **São Paulo**. A operação de maior extensão c
 | **SP-088** Pedro Eroles (Mogi-Dutra) | Mogi das Cruzes | 41+600 e 40+800 | 1 | CNL | 01/11/2025 | [pagar](https://cnl.pedagioeletronico.com.br) |
 | **SP-098** Mogi-Bertioga | Bertioga | 92+740 | 1 | CNL | 01/11/2025 | [pagar](https://cnl.pedagioeletronico.com.br) |
 | **SP-099** Tamoios, Contorno Sul | Caraguatatuba | 13+500 | 1 | Tamoios | 18/11/2024 | [pagar](https://freeflowtamoios.com.br) |
+| **SP-150** Via Anchieta | São Bernardo do Campo | 33 | 2 | Ecovias dos Imigrantes | 01/12/2026 | [pagar](https://freeflow.ecovias.com.br/onde-tem-pedagio-eletronico-no-sistema-ecovias/ecovias-imigrantes/) |
+| **SP-160** Imigrantes, sentido litoral | São Bernardo do Campo | 29 | 1 | Ecovias dos Imigrantes | 01/12/2026 | [pagar](https://freeflow.ecovias.com.br/onde-tem-pedagio-eletronico-no-sistema-ecovias/ecovias-imigrantes/) |
+| **SP-160** Imigrantes, sentido capital | São Bernardo do Campo | 37,3 | 1 | Ecovias dos Imigrantes | 01/12/2026 | [pagar](https://freeflow.ecovias.com.br/onde-tem-pedagio-eletronico-no-sistema-ecovias/ecovias-imigrantes/) |
 | **SP-270** Raposo Tavares | São Roque | 48 | 1 | Motiva Sorocabana | 01/10/2025 | [pagar](https://rodovias.motiva.com.br/sorocabana/freeflow/) |
 | **SP-270** Raposo Tavares | Alumínio e Sorocaba | 83 | 1 | Motiva Sorocabana | 01/10/2025 | [pagar](https://rodovias.motiva.com.br/sorocabana/freeflow/) |
 | **SP-270** Raposo Tavares | Araçoiaba da Serra | 111 | 1 | Motiva Sorocabana | 01/10/2025 | [pagar](https://rodovias.motiva.com.br/sorocabana/freeflow/) |
@@ -63,7 +66,7 @@ O estado com mais pórticos é **São Paulo**. A operação de maior extensão c
 | **SP-333** Laurentino Mascari | Itápolis | 179 | 1 | Ecovias Noroeste Paulista | 04/09/2024 | [pagar](https://freeflow.eco.br) |
 | **SP-351** Comendador Pedro Monteleone | Pirangi | 184+281 | 1 | Ecovias Noroeste Paulista | 01/11/2026 | [pagar](https://freeflow.eco.br) |
 
-**38 pórticos de cobrança em São Paulo**, o maior número do país. Os dois mais novos, em Pirangi e Monte Alto, substituíram praças físicas em 1º de novembro de 2026, e um terceiro, em Colina (SP-326, km 407+479), está anunciado para 1º de dezembro. O panorama do estado está em **[Free Flow em São Paulo](estados/free-flow-sp.md)**, e as páginas de rodovia em **[Via Dutra](rodovias/free-flow-dutra.md)**, **[Raposo Tavares](rodovias/free-flow-raposo-tavares.md)**, **[Tamoios](rodovias/free-flow-tamoios.md)** e **[Mogi-Bertioga](rodovias/free-flow-mogi-bertioga.md)**. Duas cidades paulistas têm duas concessionárias cobrando ao mesmo tempo, e por isso têm página própria: **[Guarulhos](municipios/free-flow-guarulhos.md)** e **[Arujá](municipios/free-flow-aruja.md)**.
+**42 pórticos de cobrança em São Paulo**, o maior número do país. Os quatro mais novos são os do **Sistema Anchieta-Imigrantes**, que substituíram as praças de Riacho Grande e Piratininga em 1º de dezembro de 2026. Pirangi e Monte Alto trocaram a praça por pórtico em 1º de novembro, e Colina, na SP-326, foi autorizada pela ARTESP a começar em 1º de dezembro, ainda sem confirmação de que a cobrança começou. O panorama do estado está em **[Free Flow em São Paulo](estados/free-flow-sp.md)**, e as páginas de rodovia em **[Anchieta-Imigrantes](rodovias/free-flow-anchieta-imigrantes.md)**, **[Via Dutra](rodovias/free-flow-dutra.md)**, **[Raposo Tavares](rodovias/free-flow-raposo-tavares.md)**, **[Tamoios](rodovias/free-flow-tamoios.md)** e **[Mogi-Bertioga](rodovias/free-flow-mogi-bertioga.md)**. Duas cidades paulistas têm duas concessionárias cobrando ao mesmo tempo, e por isso têm página própria: **[Guarulhos](municipios/free-flow-guarulhos.md)** e **[Arujá](municipios/free-flow-aruja.md)**.
 
 ---
 
@@ -148,7 +151,7 @@ O estado com mais pórticos é **São Paulo**. A operação de maior extensão c
 | **BR-101** Rio-Santos | Mangaratiba | 447,3 | 1 | RioSP | 31/03/2023 | [pagar](https://pedagiodigital.com) |
 | **BR-101** Rio-Santos | Paraty | 538,5 | 1 | RioSP | 31/03/2023 | [pagar](https://pedagiodigital.com) |
 
-**Procurando por cidade, e não por rodovia?** A lista dos 66 municípios com pórtico de cobrança está em **[Free Flow por município](FREE-FLOW-POR-MUNICIPIO.md)**.
+**Procurando por cidade, e não por rodovia?** A lista dos 67 municípios com pórtico de cobrança está em **[Free Flow por município](FREE-FLOW-POR-MUNICIPIO.md)**.
 
 **3 pórticos de cobrança no Rio de Janeiro**, e eles têm valor histórico: foi aqui que o Free Flow estreou no Brasil. O panorama do estado está em **[Free Flow no Rio de Janeiro](estados/free-flow-rj.md)** e a página do trecho em **[Free Flow na Rio-Santos](rodovias/free-flow-rio-santos.md)**.
 
@@ -199,29 +202,25 @@ Esta é a parte da lista que não existe em nenhum outro lugar, e ela tem uso pr
 
 | Rodovia | Município | Km | Situação | Concessionária |
 |---|---|---|---|---|
-| **SP-150** Via Anchieta | São Bernardo do Campo | 33 | Instalado nos dois sentidos, cobrança adiada sem data | Ecovias dos Imigrantes |
-| **SP-160** Imigrantes, descida | São Bernardo do Campo | 29 | Só monitoramento de tráfego, sem cobrança | Ecovias dos Imigrantes |
-| **SP-160** Imigrantes, subida | São Bernardo do Campo | 37,3 | Instalado em 29/10/2026, cobrança sem data | Ecovias dos Imigrantes |
 | **SP-055** Padre Manoel da Nóbrega | Itariri | 369+860 e 360+200 | Duas estruturas, só monitoramento de tráfego, sem cobrança | CNL |
 | **SP-079** Tenente Celestino Américo | Piedade e Tapiraí | 114, 138 e 193 | Instalados, cobrança adiada | Motiva Sorocabana |
 | **SP-139** Rota Sorocabana | São Miguel Arcanjo | 110 | Instalado, cobrança adiada | Motiva Sorocabana |
 | **SP-250** Bunjiro Nakao | Ibiúna, Piedade, Pilar do Sul e Capão Bonito | 56, 93, 122, 162 e 188 | Instalados, cobrança adiada | Motiva Sorocabana |
 | **SP-264** João Leme dos Santos | Salto de Pirapora | 114 e 230 | Instalados, cobrança adiada | Motiva Sorocabana |
 
-O caso mais relevante é o **Sistema Anchieta-Imigrantes**, o corredor de acesso à Baixada Santista. A situação atualizada está em **[Free Flow no Sistema Anchieta-Imigrantes](rodovias/free-flow-anchieta-imigrantes.md)**.
+O caso mais relevante saiu desta tabela em 1º de dezembro de 2026: o **Sistema Anchieta-Imigrantes**, o corredor de acesso à Baixada Santista, passou a cobrar nos quatro pórticos. O que mudou está em **[Free Flow no Sistema Anchieta-Imigrantes](rodovias/free-flow-anchieta-imigrantes.md)**. Hoje o maior grupo de estruturas sem cobrança é o da 2ª etapa da Rota Sorocabana.
 
 ---
 
 ## Onde o Free Flow ainda vai chegar
 
-Dezenove trechos têm Free Flow previsto em contrato ou com início adiado. Nenhum deles cobra por pórtico hoje. A tabela completa, com concessionária e detalhe de cada um, está na seção [Onde o Free Flow ainda vai chegar](README.md#onde-o-free-flow-ainda-vai-chegar) do hub.
+Dezessete trechos têm Free Flow previsto em contrato ou com início adiado. Nenhum deles cobra por pórtico hoje. A tabela completa, com concessionária e detalhe de cada um, está na seção [Onde o Free Flow ainda vai chegar](README.md#onde-o-free-flow-ainda-vai-chegar) do hub.
 
-Três datas para observar de perto:
+Duas datas para observar de perto:
 
 | Quando | O que acontece |
 |---|---|
-| **1º de dezembro de 2026** | Início anunciado do pórtico de **Colina**, na SP-326, o terceiro da Ecovias Noroeste Paulista na mesma rodovia |
-| **Até 14 de dezembro de 2026** | Início estimado pela concessionária para o **Sistema Anchieta-Imigrantes**, na abertura da Operação Verão. É estimativa, não data confirmada: depende de testes e de autorização da ARTESP |
+| **1º de dezembro de 2026** | Início do pórtico de **Colina**, na SP-326, autorizado pela ARTESP pela Deliberação nº 927. Entra na contagem quando houver confirmação de que a cobrança começou |
 | **Dezembro de 2026** | Início previsto em contrato do Free Flow da **Ecovias das Gerais**, nas BR-116 e BR-251, no norte de Minas |
 
 ---
@@ -247,19 +246,19 @@ Três datas para observar de perto:
 <details>
 <summary><strong>Quantas rodovias têm Free Flow no Brasil?</strong></summary>
 
-Em 17 de novembro de 2026 são 34 rodovias com cobrança ativa, somando 105 pórticos de cobrança, operados por 19 concessionárias em 8 estados: GO, MG, MT, PR, RJ, RO, RS e SP. Outros 19 trechos têm Free Flow previsto ou adiado.
+Em 1º de dezembro de 2026 são 36 rodovias com cobrança ativa, somando 109 pórticos de cobrança, operados por 20 concessionárias em 8 estados: GO, MG, MT, PR, RJ, RO, RS e SP. Outros 17 trechos têm Free Flow previsto ou adiado.
 </details>
 
 <details>
 <summary><strong>Onde tem Free Flow em São Paulo?</strong></summary>
 
-São Paulo concentra 38 pórticos de cobrança, na Via Dutra (trecho metropolitano), no Rodoanel Norte, nas SP-055, SP-088 e SP-098 da CNL, no Contorno Sul da Tamoios, na Raposo Tavares e nas SP-323, SP-326, SP-333 e SP-351 da Ecovias Noroeste Paulista. A lista pórtico a pórtico está [nesta página](#são-paulo).
+São Paulo concentra 42 pórticos de cobrança, na Via Dutra (trecho metropolitano), no Rodoanel Norte, na Anchieta e na Imigrantes, nas SP-055, SP-088 e SP-098 da CNL, no Contorno Sul da Tamoios, na Raposo Tavares e nas SP-323, SP-326, SP-333 e SP-351 da Ecovias Noroeste Paulista. A lista pórtico a pórtico está [nesta página](#são-paulo).
 </details>
 
 <details>
 <summary><strong>A Anchieta e a Imigrantes já cobram Free Flow?</strong></summary>
 
-Não. Os pórticos estão instalados, o da Imigrantes sentido capital no km 37,3 desde 29 de outubro de 2026, mas a cobrança foi adiada em 27 de julho de 2026 e não tem data confirmada; a concessionária estima começar até 14 de dezembro de 2026, na abertura da Operação Verão. As praças físicas seguem em operação normal. Qualquer cobrança de Free Flow nessas rodovias hoje é motivo de desconfiança.
+Sim, desde 0h de 1º de dezembro de 2026. São quatro pórticos: dois no km 33 da Anchieta, um por sentido, e dois na Imigrantes, no km 29, sentido litoral, e no km 37,3, sentido capital. As praças de Riacho Grande e Piratininga deixaram de cobrar. O detalhe está em [Free Flow no Sistema Anchieta-Imigrantes](rodovias/free-flow-anchieta-imigrantes.md).
 </details>
 
 <details>
@@ -298,7 +297,7 @@ Em caso de divergência, **as fontes oficiais prevalecem sobre o que está aqui*
 
 <div align="center">
 
-### 105 pórticos, um extrato só
+### 109 pórticos, um extrato só
 
 Com uma tag ativa, a tarifa é debitada automaticamente em qualquer um deles, entra nos descontos do trecho e aparece em um lugar só.
 

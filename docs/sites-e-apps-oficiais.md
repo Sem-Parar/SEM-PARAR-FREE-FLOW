@@ -1,10 +1,10 @@
 # Sites e apps oficiais para pagar o Free Flow (lista verificada)
 
-**Esta é a lista dos canais oficiais de consulta e pagamento do Free Flow no Brasil, 33 endereços conferidos um a um, com o nível de verificação declarado. A regra que organiza tudo: canal de governo nunca recebe pagamento e nunca pede dados de cartão. ANTT, app CNH do Brasil, Portal de Serviços Senatran e Siga Fácil apenas mostram a passagem e encaminham à concessionária, que é quem cobra.**
+**Esta é a lista dos canais oficiais de consulta e pagamento do Free Flow no Brasil, 34 endereços conferidos um a um, com o nível de verificação declarado. A regra que organiza tudo: canal de governo nunca recebe pagamento e nunca pede dados de cartão. ANTT, app CNH do Brasil, Portal de Serviços Senatran e Siga Fácil apenas mostram a passagem e encaminham à concessionária, que é quem cobra.**
 
 Vale para o sistema com qualquer um dos três nomes: **Free Flow**, **pedágio eletrônico** e **pedágio sem cancela**.
 
-> Publicado em 26 de agosto de 2026. Última verificação dos canais em 9 de novembro de 2026. Última atualização em 17 de novembro de 2026.
+> Publicado em 26 de agosto de 2026. Última verificação dos canais em 1º de dezembro de 2026. Última atualização em 1º de dezembro de 2026.
 > Parte do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](../README.md). O dado bruto está em [`dados/canais-oficiais-pagamento.csv`](../dados/canais-oficiais-pagamento.csv).
 
 ---
@@ -55,6 +55,7 @@ Nenhum dos cinco recebe pagamento de pedágio. Nenhum dos cinco pede dados de ca
 | **Pedágio Digital** | Motiva e EcoRodovias, operado por Inovap 5 | Trechos das concessionárias Motiva e Ecovias. Também tem app | [pedagiodigital.com](https://pedagiodigital.com) |
 | **Rede CCR Pagamentos** | Motiva | Consulta avulsa sem cadastro. O pagamento se conclui no Pedágio Digital | [rede.ccrpagamentos.com.br](https://rede.ccrpagamentos.com.br) |
 | **Free Flow Sistema Ecovias** | EcoRodovias | Trechos Ecovias. Encaminha o pagamento ao Pedágio Digital | [freeflow.ecovias.com.br](https://freeflow.ecovias.com.br) |
+| **Free Flow Ecovias Imigrantes** | Ecovias dos Imigrantes | SP-150 e SP-160, Sistema Anchieta-Imigrantes, desde 01/12/2026. Segue para o Pedágio Digital; há também totens nos postos e bases operacionais | [freeflow.ecovias.com.br](https://freeflow.ecovias.com.br/onde-tem-pedagio-eletronico-no-sistema-ecovias/ecovias-imigrantes/) |
 | **Free Flow Ecovias Noroeste Paulista** | EcoRodovias | SP-323, SP-326, SP-333 e SP-351. Endereço atual da concessionária; o antigo `freeflow.econoroeste.com.br` saiu de uso | [freeflow.eco.br](https://freeflow.eco.br) |
 | **Pedágio Eletrônico Nova 381** | Nova 381 | BR-381/MG. Passagem disponível para consulta em até 2 horas, mais 25 totens no trecho | [pedagioeletronico.nova381.com](https://pedagioeletronico.nova381.com) |
 | **Pedágio Eletrônico Nova 364** | Nova 364 | BR-364/RO. Isenções exigem cadastro prévio. 14 totens nas bases SAU | [pedagioeletronico.nova364.com](https://pedagioeletronico.nova364.com) |

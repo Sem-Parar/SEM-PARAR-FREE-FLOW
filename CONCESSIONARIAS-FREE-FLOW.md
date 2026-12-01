@@ -1,17 +1,17 @@
 # Concessionárias com Free Flow no Brasil: quem cobra o quê
 
-**Dezenove concessionárias operam Free Flow no Brasil, distribuídas em nove grupos econômicos identificados, mais quatro que não divulgam o controlador. A maior é a Motiva, ex-CCR, que sozinha responde por mais de um quarto dos pórticos de cobrança do país. Passar por um pórtico não diz para quem você vai pagar: quem cobra é a concessionária daquele trecho, e o site onde você paga muitas vezes tem outro nome, porque boa parte das concessionárias contrata uma plataforma para processar o pagamento.**
+**Vinte concessionárias operam Free Flow no Brasil, distribuídas em nove grupos econômicos identificados, mais quatro que não divulgam o controlador. A maior é a Motiva, ex-CCR, que sozinha responde por mais de um quarto dos pórticos de cobrança do país. Passar por um pórtico não diz para quem você vai pagar: quem cobra é a concessionária daquele trecho, e o site onde você paga muitas vezes tem outro nome, porque boa parte das concessionárias contrata uma plataforma para processar o pagamento.**
 
 Esta página existe para resolver a pergunta que vem depois da passagem: passei, mas pago para quem, e por que o endereço que abriu não tem o nome da rodovia?
 
-> Publicado em 26 de agosto de 2026. Última atualização em 17 de novembro de 2026.
+> Publicado em 26 de agosto de 2026. Última atualização em 1º de dezembro de 2026.
 > Índice do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](README.md). Base de dados em [`dados/concessionarias-free-flow.csv`](dados/concessionarias-free-flow.csv).
 
 ---
 
 ## Índice
 
-- [As dezenove concessionárias em operação](#as-dezenove-concessionárias-em-operação)
+- [As vinte concessionárias em operação](#as-vinte-concessionárias-em-operação)
 - [Por grupo econômico](#por-grupo-econômico)
 - [Por que o site de pagamento tem outro nome](#por-que-o-site-de-pagamento-tem-outro-nome)
 - [As quatro plataformas que processam o pagamento](#as-quatro-plataformas-que-processam-o-pagamento)
@@ -24,9 +24,9 @@ Esta página existe para resolver a pergunta que vem depois da passagem: passei,
 
 ---
 
-## As dezenove concessionárias em operação
+## As vinte concessionárias em operação
 
-Ordenadas por número de pórticos de cobrança. Verificado em **17 de novembro de 2026**.
+Ordenadas por número de pórticos de cobrança. Verificado em **1º de dezembro de 2026**.
 
 | Concessionária | Grupo | UF | Esfera | Pórticos | Plataforma de pagamento |
 |---|---|:---:|:---:|:---:|---|
@@ -41,6 +41,7 @@ Ordenadas por número de pórticos de cobrança. Verificado em **17 de novembro 
 | **Nova 381** | 4UM e Opportunity | MG | federal | 5 | própria (Alpdex) |
 | **Concessionária Novo Litoral** | n/d | SP | estadual | 5 | Movvia |
 | **Rota Agro MT-GO** (Way-364) | Way Brasil | GO; MT | federal | 5 | própria (Way Rodovias) |
+| **Ecovias dos Imigrantes** | EcoRodovias | SP | estadual | 4 | Pedágio Digital |
 | **EPR Iguaçu** | Grupo EPR | PR | federal | 4 | própria |
 | **Motiva Sorocabana** | Motiva (ex-CCR) | SP | estadual | 3 | Pedágio Digital |
 | **PRVias** | Motiva (ex-CCR) | PR | federal | 2 | Pedágio Digital |
@@ -50,7 +51,7 @@ Ordenadas por número de pórticos de cobrança. Verificado em **17 de novembro 
 | **Concessionária Tamoios** | n/d | SP | estadual | 1 | própria |
 | **Elovias** | Consórcio Nova Estrada Real | MG | federal | 1 | própria |
 
-**Total de 105 pórticos de cobrança.** O mapa pórtico a pórtico, com município e quilômetro, está em [Rodovias com Free Flow no Brasil](RODOVIAS-COM-FREE-FLOW.md). O canal oficial de pagamento de cada uma está em [Como pagar o pedágio Free Flow](docs/como-pagar.md).
+**Total de 109 pórticos de cobrança.** O mapa pórtico a pórtico, com município e quilômetro, está em [Rodovias com Free Flow no Brasil](RODOVIAS-COM-FREE-FLOW.md). O canal oficial de pagamento de cada uma está em [Como pagar o pedágio Free Flow](docs/como-pagar.md).
 
 **Sobre o `n/d` na coluna Grupo:** significa que não localizamos, em fonte oficial, a divulgação do grupo controlador daquela concessionária. Não significa que ela não tenha um. Preferimos registrar a lacuna a preencher por dedução.
 
@@ -66,7 +67,7 @@ O mesmo dado, agrupado. É aqui que aparece a concentração. As linhas sem grup
 | **Grupo EPR** | EPR Paraná; EPR Iguaçu; EPR Sul de Minas | 13 |
 | **4UM e Opportunity** | Nova 364; Nova 381 | 12 |
 | **Fundo Aviva e 4i Capital** | Rota Verde Goiás | 11 |
-| **EcoRodovias** | Ecovias Noroeste Paulista | 6 |
+| **EcoRodovias** | Ecovias Noroeste Paulista; Ecovias dos Imigrantes | 10 |
 | **Grupo Terracom** | Rota dos Grãos | 6 |
 | Controlador não divulgado | CSG | 6 |
 | Controlador não divulgado | Rota da Integração | 6 |
@@ -77,9 +78,9 @@ O mesmo dado, agrupado. É aqui que aparece a concentração. As linhas sem grup
 | Controlador não divulgado | Tamoios | 1 |
 | **Consórcio Nova Estrada Real** | Elovias | 1 |
 
-**Motiva sozinha opera mais de um quarto dos pórticos de cobrança do país**, e os três maiores grupos somados passam de metade. O grupo **Way Brasil** aparece em duas linhas porque as duas concessões têm composições societárias diferentes: a Way-262 é dividida com a Kinea, e a Rota Agro MT-GO vem da Way Concessões. Somadas, são 7 pórticos. Para o motorista isso tem uma consequência prática boa: quem roda por trechos de um mesmo grupo paga tudo no mesmo lugar.
+**Motiva sozinha opera mais de um quarto dos pórticos de cobrança do país**, e os quatro maiores grupos somados passam de metade. O grupo **Way Brasil** aparece em duas linhas porque as duas concessões têm composições societárias diferentes: a Way-262 é dividida com a Kinea, e a Rota Agro MT-GO vem da Way Concessões. Somadas, são 7 pórticos. Para o motorista isso tem uma consequência prática boa: quem roda por trechos de um mesmo grupo paga tudo no mesmo lugar.
 
-Vale registrar o outro lado. A EcoRodovias aparece pequena nesta tabela, com seis pórticos, mas é uma das maiores operadoras rodoviárias do país. A diferença é que a maior parte da malha dela ainda cobra em praça com cancela, e as conversões estão contratadas para os próximos anos. A tabela mede Free Flow hoje, não tamanho de concessionária.
+Vale registrar o outro lado. A EcoRodovias passou de seis para dez pórticos em 1º de dezembro de 2026, com o Sistema Anchieta-Imigrantes, e ainda assim aparece abaixo do tamanho que tem: é uma das maiores operadoras rodoviárias do país, e a maior parte da malha dela ainda cobra em praça com cancela, com as conversões contratadas para os próximos anos. A tabela mede Free Flow hoje, não tamanho de concessionária.
 
 ---
 
@@ -100,7 +101,7 @@ O resultado é que você passa numa rodovia da Motiva e o pagamento abre em `ped
 | Plataforma | Quem usa | Pórticos atendidos |
 |---|---|:---:|
 | **Própria da concessionária** | EPR Paraná; EPR Iguaçu; EPR Sul de Minas; CSG; Via SP Serra; Way-262; Rota Agro MT-GO; Tamoios; Rota dos Grãos; Rota da Integração; Elovias | 42 |
-| **Pedágio Digital** | RioSP; Motiva Sorocabana; PRVias; Ecovias Noroeste Paulista | 35 |
+| **Pedágio Digital** | RioSP; Motiva Sorocabana; PRVias; Ecovias Noroeste Paulista; Ecovias dos Imigrantes | 39 |
 | **Alpdex** | Rota Verde Goiás; Nova 364; Nova 381 | 23 |
 | **Movvia** | Concessionária Novo Litoral, e como parceiro da CSG | 5 |
 
@@ -117,7 +118,7 @@ Duas observações que ajudam a ler a tabela.
 Três verificações, em ordem de confiança:
 
 1. **Comece pelo site da concessionária**, digitando o endereço no navegador, e siga o link de pagamento a partir dali. É o caminho mais seguro e o único que não depende de você reconhecer domínio.
-2. **Confira na tabela deste repositório**, em [Sites e apps oficiais para pagar o Free Flow](docs/sites-e-apps-oficiais.md), com 29 canais conferidos um a um.
+2. **Confira na tabela deste repositório**, em [Sites e apps oficiais para pagar o Free Flow](docs/sites-e-apps-oficiais.md), com 34 canais conferidos um a um.
 3. **Consulte pelo app CNH do Brasil**, que mostra a passagem e encaminha à concessionária responsável, sem receber pagamento.
 
 E dois sinais de alerta que valem para qualquer endereço:
@@ -148,7 +149,7 @@ A regra prática: **confirme sempre no canal da concessionária do trecho.** O q
 | Página | O que responde |
 |---|---|
 | [Free Flow da Motiva, ex-CCR](concessionarias/free-flow-motiva-ccr.md) | Quais concessões do maior grupo já cobram por pórtico, o que é o Pedágio Digital e por que o app tem outro nome |
-| [Free Flow da Ecovias](concessionarias/free-flow-ecovias.md) | A pioneira estadual paulista, os seis pórticos em operação, a mudança de endereço e de prazo, e o que vem no Sistema Anchieta-Imigrantes |
+| [Free Flow da Ecovias](concessionarias/free-flow-ecovias.md) | A pioneira estadual paulista, os seis pórticos do noroeste, a mudança de endereço e de prazo, e os quatro do Sistema Anchieta-Imigrantes, que cobram desde 1º de dezembro de 2026 |
 | [Free Flow da CSG](concessionarias/free-flow-csg.md) | Os seis pórticos gaúchos, o primeiro pórtico estadual do Brasil, o caminho do motociclista e os canais parceiros |
 | [Free Flow do Grupo EPR](concessionarias/free-flow-epr.md) | As três concessões que já cobram, o prazo de 30 dias, o pagamento na praça física e a regra de eixo suspenso |
 | [Free Flow da Rota Verde Goiás](concessionarias/free-flow-rota-verde.md) | Os 11 pórticos em 7 pontos, por que a concessionária não vende tag e o desconto que cresce até a trigésima passagem |
@@ -169,7 +170,6 @@ Concessionárias com Free Flow **previsto ou adiado**, que hoje não cobram por 
 
 | Concessionária | UF | Situação |
 |---|:---:|---|
-| Ecovias dos Imigrantes | SP | adiado, pórticos instalados no Sistema Anchieta-Imigrantes |
 | Via Campo | PR | adiado, sistema em homologação sem previsão |
 | Ecovias Raposo Castello | SP | previsto, Nova Raposo |
 | Ecovias das Gerais | MG | previsto, contrato prevê a partir de dezembro de 2026 |
@@ -236,7 +236,7 @@ Em caso de divergência, as fontes oficiais prevalecem sobre o que está aqui.
 
 <div align="center">
 
-### Uma tag, dezenove concessionárias, um extrato
+### Uma tag, vinte concessionárias, um extrato
 
 Com a Tag Sem Parar, a pergunta "pago para quem?" deixa de existir: a cobrança de qualquer pórtico cai na mesma fatura.
 

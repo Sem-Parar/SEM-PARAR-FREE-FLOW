@@ -106,7 +106,7 @@ Quem conhece o texto reconhece a falsificação na hora. A base legal completa, 
 
 Existe uma checagem que quase ninguém faz e que derruba o golpe na origem: **conferir se aquele trecho cobra por pórtico hoje.**
 
-Vários pórticos estão instalados e ainda não cobram. O caso mais visível é o **Sistema Anchieta-Imigrantes**, onde os pórticos existem, o sistema até já foi homologado pela Senatran, e a cobrança segue adiada. Também estão nessa situação trechos da Rota Sorocabana e o lote da Via Campo, no Paraná.
+Vários pórticos estão instalados e ainda não cobram. Hoje estão nessa situação os trechos da 2ª etapa da Rota Sorocabana e o lote da Via Campo, no Paraná. O **Sistema Anchieta-Imigrantes** ficou assim por quatro meses, com o sistema homologado e a cobrança adiada, e só começou a cobrar em 1º de dezembro de 2026: qualquer cobrança dele com passagem anterior a essa data é golpe.
 
 **Cobrança apresentada em nome de qualquer trecho que ainda não cobra é fraude, sem meio-termo.** A lista completa dos pórticos instalados que não cobram está em [Rodovias com Free Flow no Brasil](../RODOVIAS-COM-FREE-FLOW.md) e no dado bruto em [`dados/porticos-free-flow.csv`](../dados/porticos-free-flow.csv).
 
@@ -137,7 +137,7 @@ Três caminhos, todos gratuitos e nenhum deles depende de link recebido:
 | **Site da concessionária** | Digite o endereço no navegador. O de-para de rodovia para concessionária está em [Como consultar o Free Flow pela placa](consultar-pela-placa.md) |
 | **Sua operadora de tag** | Se você tem tag, o extrato dela é a fonte, e ali não existe cobrança surpresa |
 
-E a lista verificada de 29 canais legítimos, conferidos um a um, está em [Sites e apps oficiais para pagar o Free Flow](sites-e-apps-oficiais.md).
+E a lista verificada de 34 canais legítimos, conferidos um a um, está em [Sites e apps oficiais para pagar o Free Flow](sites-e-apps-oficiais.md).
 
 ---
 

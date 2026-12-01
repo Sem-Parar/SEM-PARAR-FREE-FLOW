@@ -1,10 +1,10 @@
 # Quais tags funcionam no Free Flow: a lista por concessionária
 
-**Todas as 19 concessionárias com Free Flow ativo no Brasil aceitam tag. Nas rodovias federais concedidas a aceitação é obrigatória por lei: qualquer tag autorizada pela ANTT é lida por qualquer pórtico federal, por força da interoperabilidade prevista na Lei nº 14.157/2021. Nas rodovias estaduais vale a lista da agência reguladora do estado, e em São Paulo as concessionárias publicam cinco operadoras autorizadas pela ARTESP: ConectCar, Move Mais, Sem Parar, Taggy e Veloe.**
+**Todas as 20 concessionárias com Free Flow ativo no Brasil aceitam tag. Nas rodovias federais concedidas a aceitação é obrigatória por lei: qualquer tag autorizada pela ANTT é lida por qualquer pórtico federal, por força da interoperabilidade prevista na Lei nº 14.157/2021. Nas rodovias estaduais vale a lista da agência reguladora do estado, e em São Paulo as concessionárias publicam cinco operadoras autorizadas pela ARTESP: ConectCar, Move Mais, Sem Parar, Taggy e Veloe.**
 
 Em resumo: não existe hoje pórtico de Free Flow em operação no país que recuse tag. O que muda de um trecho para outro é a lista de operadoras aceitas e as regras de desconto.
 
-> Publicado em 26 de agosto de 2026. Última atualização em 17 de novembro de 2026.
+> Publicado em 26 de agosto de 2026. Última atualização em 1º de dezembro de 2026.
 > Parte do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](../README.md). Base de dados em [`dados/tags-aceitas-free-flow.csv`](../dados/tags-aceitas-free-flow.csv).
 
 ---
@@ -38,7 +38,7 @@ A Resolução ANTT nº 6.079/2026, no art. 63-D, foi além e deixou explícito q
 
 ## Tabela de aceitação por concessionária
 
-Todas as concessionárias com Free Flow **em operação**, ordenadas por esfera. Gerada a partir de [`dados/tags-aceitas-free-flow.csv`](../dados/tags-aceitas-free-flow.csv), verificada em **17 de novembro de 2026**.
+Todas as concessionárias com Free Flow **em operação**, ordenadas por esfera. Gerada a partir de [`dados/tags-aceitas-free-flow.csv`](../dados/tags-aceitas-free-flow.csv), verificada em **1º de dezembro de 2026**.
 
 | Concessionária | UF | Regulador | Aceita tag | Operadoras publicadas | Descontos por tag |
 |---|:---:|:---:|:---:|---|:---:|
@@ -55,6 +55,7 @@ Todas as concessionárias com Free Flow **em operação**, ordenadas por esfera.
 | **Concessionária Novo Litoral** (SP-055, SP-088, SP-098) | SP | ARTESP | sim | ConectCar; Move Mais; Sem Parar; Taggy; Veloe | DBT; DUF |
 | **Concessionária Tamoios** (SP-099) | SP | ARTESP | sim | ConectCar; Move Mais; Sem Parar; Taggy; Veloe | n/d |
 | **Ecovias Noroeste Paulista** (SP-326, SP-333) | SP | ARTESP | sim | lista da ARTESP | DBT; DUF |
+| **Ecovias dos Imigrantes** (SP-150, SP-160) | SP | ARTESP | sim | lista da ARTESP | não |
 | **Motiva Sorocabana** (SP-270) | SP | ARTESP | sim | lista da ARTESP | n/d |
 | **Via SP Serra** (Rodoanel Norte, SP-021) | SP | ARTESP | sim | lista da ARTESP | n/d |
 | **Caminhos da Serra Gaúcha** (ERS-122, ERS-240, ERS-446) | RS | AGERGS | sim | lista da AGERGS | DBT; DUF |
@@ -64,7 +65,7 @@ Todas as concessionárias com Free Flow **em operação**, ordenadas por esfera.
 
 **Como ler a coluna "Operadoras publicadas".** "Interoperabilidade federal" significa que a aceitação decorre da norma da ANTT e a concessionária não publica lista própria. "Lista da ARTESP", "lista da AGERGS" e "lista do DER-MG" significam que vale a lista da agência reguladora e a concessionária não a reproduz no próprio site. Nomes de operadora só aparecem quando a **própria concessionária** os publica.
 
-**Sobre `n/d` na coluna de descontos:** significa que a concessionária não publica de forma explícita quais descontos aplica ao usuário de tag, e não que não haja desconto. Nenhum percentual foi registrado aqui: eles mudam por contrato e ficam na tabela tarifária oficial de cada concessionária, linkada em [`dados/rodovias-free-flow.csv`](../dados/rodovias-free-flow.csv).
+**Sobre `n/d` na coluna de descontos:** significa que a concessionária não publica de forma explícita quais descontos aplica ao usuário de tag, e não que não haja desconto. **O `não` é diferente:** aparece só onde a própria concessionária declara que não há desconto, como a Ecovias dos Imigrantes, que mantém nos pórticos as condições das praças. Nenhum percentual foi registrado aqui: eles mudam por contrato e ficam na tabela tarifária oficial de cada concessionária, linkada em [`dados/rodovias-free-flow.csv`](../dados/rodovias-free-flow.csv).
 
 ---
 
@@ -136,7 +137,7 @@ Não. O cadastro fica com a sua operadora de tag, e é ela que se comunica com o
 <details>
 <summary><strong>Existe alguma rodovia com Free Flow que só aceita placa?</strong></summary>
 
-Hoje, não. As 19 concessionárias com Free Flow em operação aceitam tag. Vale a ressalva de que a lista muda rápido: pórtico novo entra e concessionária nova assume trecho. Este repositório é atualizado em até 72 horas depois de cada mudança confirmada.
+Hoje, não. As 20 concessionárias com Free Flow em operação aceitam tag. Vale a ressalva de que a lista muda rápido: pórtico novo entra e concessionária nova assume trecho. Este repositório é atualizado em até 72 horas depois de cada mudança confirmada.
 </details>
 
 <details>

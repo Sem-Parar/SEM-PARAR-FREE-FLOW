@@ -1,10 +1,10 @@
-# Free Flow por município: as 66 cidades com pórtico de cobrança no Brasil
+# Free Flow por município: as 67 cidades com pórtico de cobrança no Brasil
 
-**Sessenta e seis municípios brasileiros têm pelo menos um pórtico de Free Flow cobrando tarifa hoje, distribuídos por 34 rodovias, 19 concessionárias e 8 estados: São Paulo, Paraná, Goiás, Minas Gerais, Rondônia, Rio Grande do Sul, Rio de Janeiro e Mato Grosso. A tabela abaixo lista todos, com a rodovia, o quilômetro, quantos pórticos e quem cobra. Use Ctrl+F, ou Cmd+F no Mac, e procure o nome da sua cidade.**
+**Sessenta e sete municípios brasileiros têm pelo menos um pórtico de Free Flow cobrando tarifa hoje, distribuídos por 36 rodovias, 20 concessionárias e 8 estados: São Paulo, Paraná, Goiás, Minas Gerais, Rondônia, Rio Grande do Sul, Rio de Janeiro e Mato Grosso. A tabela abaixo lista todos, com a rodovia, o quilômetro, quantos pórticos e quem cobra. Use Ctrl+F, ou Cmd+F no Mac, e procure o nome da sua cidade.**
 
 Se a sua cidade não estiver na lista, **não existe cobrança de Free Flow nela**, e qualquer mensagem dizendo o contrário merece desconfiança. **Há uma exceção, em Mato Grosso:** os 12 pórticos das MT-130, MT-020 e MT-326 começaram a cobrar em outubro de 2026 e as concessionárias não publicam o município de cada um. Eles estão num [bloco próprio](#pórticos-sem-município-divulgado), com as cidades dos trechos.
 
-> Publicado em 26 de agosto de 2026. Última atualização em 17 de novembro de 2026.
+> Publicado em 26 de agosto de 2026. Última atualização em 1º de dezembro de 2026.
 > Parte do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](README.md). Gerada a partir de [`dados/porticos-free-flow.csv`](dados/porticos-free-flow.csv).
 
 ---
@@ -23,7 +23,7 @@ Se a sua cidade não estiver na lista, **não existe cobrança de Free Flow nela
 
 ## Sua cidade tem Free Flow?
 
-Todos os municípios com pórtico de cobrança **em operação**, em ordem alfabética. São 64 registros para 66 municípios, porque alguns pórticos ficam na divisa entre duas cidades e um deles tem o município em divergência entre as fontes.
+Todos os municípios com pórtico de cobrança **em operação**, em ordem alfabética. São 67 registros para 67 municípios, e a coincidência é só aritmética: alguns pórticos ficam na divisa entre duas cidades e um deles tem o município em divergência entre as fontes, enquanto São Bernardo do Campo aparece em três registros, um por pórtico do Sistema Anchieta-Imigrantes.
 
 | Município | UF | Rodovia | km | Pórticos | Quem cobra |
 |---|:---:|---|---|:---:|---|
@@ -83,6 +83,9 @@ Todos os municípios com pórtico de cobrança **em operação**, em ordem alfab
 | **Santa Lúcia** | PR | BR-163 | 154 | 1 | [EPR Iguaçu](concessionarias/free-flow-epr.md) |
 | **Santa Lúcia** | PR | BR-163 | 156,1 | 1 | [EPR Iguaçu](concessionarias/free-flow-epr.md) |
 | **Santos** | SP | SP-055 | 236+000 | 1 | [Novo Litoral](concessionarias/free-flow-novo-litoral.md) |
+| **São Bernardo do Campo** | SP | SP-150 | 33 | 2 | [Ecovias dos Imigrantes](rodovias/free-flow-anchieta-imigrantes.md) |
+| **São Bernardo do Campo** | SP | SP-160 | 29 | 1 | [Ecovias dos Imigrantes](rodovias/free-flow-anchieta-imigrantes.md) |
+| **São Bernardo do Campo** | SP | SP-160 | 37,3 | 1 | [Ecovias dos Imigrantes](rodovias/free-flow-anchieta-imigrantes.md) |
 | **São Paulo; Guarulhos; Arujá** | SP | BR-116 | 204 a 231 | 21 | [RioSP](concessionarias/free-flow-motiva-ccr.md) |
 | **São Roque** | SP | SP-270 | 48 | 1 | [Motiva Sorocabana](concessionarias/free-flow-motiva-ccr.md) |
 | **São Sebastião do Caí** | RS | ERS-122 | 4,6 | 1 | [CSG](concessionarias/free-flow-csg.md) |
@@ -92,7 +95,7 @@ Todos os municípios com pórtico de cobrança **em operação**, em ordem alfab
 | **Theobroma / Jaru** | RO | BR-364 | 452,3 | 1 | [Nova 364](concessionarias/free-flow-nova-364.md) |
 | **Vitorino** | PR | PR-280 | 234,3 | 1 | [EPR Iguaçu](concessionarias/free-flow-epr.md) |
 
-**Total de 105 pórticos de cobrança em operação**, somando a tabela acima e o bloco de Mato Grosso abaixo.
+**Total de 109 pórticos de cobrança em operação**, somando a tabela acima e o bloco de Mato Grosso abaixo.
 
 ---
 
@@ -144,7 +147,6 @@ Existem estruturas de pórtico instaladas que **não cobram nada**, e saber diss
 | Onde | Situação |
 |---|---|
 | **Itariri (SP)**, SP-055, km 369+860 e 360+200 | Duas estruturas que operam apenas como monitoramento de tráfego |
-| **São Bernardo do Campo (SP)**, SP-150 km 33 e SP-160 km 29 e km 37,3 | Sistema Anchieta-Imigrantes: instalados, início adiado e sem nova data. A estrutura do km 29 passou a cumprir função de monitoramento, e o pórtico do km 37,3 foi instalado em 29/10/2026 |
 | **Ibiúna, Piedade, Tapiraí, Pilar do Sul, Capão Bonito, São Miguel Arcanjo e Salto de Pirapora (SP)**, nas SP-079, SP-139, SP-250 e SP-264 | Estruturas da 2ª etapa da Rota Sorocabana, instaladas e sem cobrança, com início adiado |
 
 **Cobrança apresentada como sendo de qualquer um desses pontos é motivo de desconfiança.** A lista completa, com status por estrutura, está em [`dados/porticos-free-flow.csv`](dados/porticos-free-flow.csv), e como reconhecer uma página falsa está em [Golpe do falso pedágio](docs/golpe-do-falso-pedagio.md).
@@ -170,7 +172,7 @@ A forma oficial mais simples é o app **CNH do Brasil**, com o app atualizado, n
 <details>
 <summary><strong>Quantos municípios têm Free Flow no Brasil?</strong></summary>
 
-Sessenta e seis identificados, em 17 de novembro de 2026, mais os trechos de Mato Grosso cujos pórticos ainda não têm município divulgado. Ao todo são 105 pórticos de cobrança em operação. O número muda com frequência: o próximo anunciado é o de Colina (SP), na SP-326, para 1º de dezembro de 2026.
+Sessenta e sete identificados, em 1º de dezembro de 2026, mais os trechos de Mato Grosso cujos pórticos ainda não têm município divulgado. Ao todo são 109 pórticos de cobrança em operação. O número muda com frequência: o mais novo é São Bernardo do Campo (SP), com os quatro pórticos do Sistema Anchieta-Imigrantes, e o próximo é Colina (SP), na SP-326, autorizada pela ARTESP a começar em 1º de dezembro de 2026 e ainda sem confirmação de que a cobrança começou.
 </details>
 
 <details>
