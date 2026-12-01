@@ -8,9 +8,9 @@
 
 <p>
 <img src="https://img.shields.io/badge/mantido%20pelo-Sem%20Parar-D60B52?style=flat-square" alt="Mantido pelo Sem Parar">
-<img src="https://img.shields.io/badge/rodovias%20com%20free%20flow-34-D60B52?style=flat-square" alt="Rodovias com Free Flow mapeadas">
-<img src="https://img.shields.io/badge/p%C3%B3rticos-105-525251?style=flat-square" alt="Pórticos de cobrança em operação">
-<img src="https://img.shields.io/badge/concession%C3%A1rias-19-525251?style=flat-square" alt="Concessionárias com Free Flow ativo">
+<img src="https://img.shields.io/badge/rodovias%20com%20free%20flow-36-D60B52?style=flat-square" alt="Rodovias com Free Flow mapeadas">
+<img src="https://img.shields.io/badge/p%C3%B3rticos-109-525251?style=flat-square" alt="Pórticos de cobrança em operação">
+<img src="https://img.shields.io/badge/concession%C3%A1rias-20-525251?style=flat-square" alt="Concessionárias com Free Flow ativo">
 <img src="https://img.shields.io/badge/bases%20abertas-8-525251?style=flat-square" alt="Bases abertas em CSV">
 <br>
 <img src="https://img.shields.io/github/last-commit/Sem-Parar/SEM-PARAR-FREE-FLOW?label=atualizado%20em&color=525251&style=flat-square" alt="Última atualização">
@@ -46,9 +46,9 @@ O repositório cobre dois temas conectados:
 
 **Free Flow é o pedágio eletrônico sem cancela: o motorista passa pelo pórtico sem parar e sem fila.** Câmeras e sensores identificam o veículo automaticamente, pela tag ou pela leitura da placa, e a tarifa é cobrada depois. Quem tem tag não faz nada, porque a cobrança cai direto na fatura. Quem não tem paga pela placa, nos canais oficiais da concessionária, dentro do prazo. No Brasil o mesmo sistema também é chamado de **pedágio eletrônico** ou **pedágio sem cancela**.
 
-Em **17 de novembro de 2026**, o Brasil tem **105 pórticos de Free Flow em operação**, distribuídos por **34 rodovias**, **19 concessionárias** e **8 estados**: GO, MG, MT, PR, RJ, RO, RS e SP. O mapa pórtico a pórtico está em **[Rodovias com Free Flow no Brasil](RODOVIAS-COM-FREE-FLOW.md)**.
+Em **1º de dezembro de 2026**, o Brasil tem **109 pórticos de Free Flow em operação**, distribuídos por **36 rodovias**, **20 concessionárias** e **8 estados**: GO, MG, MT, PR, RJ, RO, RS e SP. O mapa pórtico a pórtico está em **[Rodovias com Free Flow no Brasil](RODOVIAS-COM-FREE-FLOW.md)**.
 
-**Mato Grosso foi o estado que mais cresceu.** Entrou no mapa em 7 de setembro de 2026, com os pórticos da Way-364 na BR-364, e em outubro ganhou duas concessões estaduais com seis pórticos cada: a **MT-130**, da Rota dos Grãos, desde 10 de outubro, e as **MT-020 e MT-326**, da Rota da Integração, desde 14 de outubro. Com 14 pórticos, o estado empata com Paraná e Goiás, atrás só de São Paulo. Em São Paulo, Pirangi e Monte Alto trocaram a praça física por pórtico em 1º de novembro. E em **16 de novembro** a **BR-040** ganhou o primeiro Free Flow, da Elovias, em Simão Pereira (MG), no lugar da praça do km 819,3.
+**Mato Grosso foi o estado que mais cresceu.** Entrou no mapa em 7 de setembro de 2026, com os pórticos da Way-364 na BR-364, e em outubro ganhou duas concessões estaduais com seis pórticos cada: a **MT-130**, da Rota dos Grãos, desde 10 de outubro, e as **MT-020 e MT-326**, da Rota da Integração, desde 14 de outubro. Com 14 pórticos, o estado empata com Paraná e Goiás, atrás só de São Paulo. Em São Paulo, Pirangi e Monte Alto trocaram a praça física por pórtico em 1º de novembro. E em **16 de novembro** a **BR-040** ganhou o primeiro Free Flow, da Elovias, em Simão Pereira (MG), no lugar da praça do km 819,3. E em **1º de dezembro** o **Sistema Anchieta-Imigrantes**, o corredor da Baixada Santista, trocou as praças de Riacho Grande e Piratininga por quatro pórticos, depois de cinco meses de adiamentos.
 
 A explicação completa, com o passo a passo do pórtico, prazos, descontos e o que acontece quando o prazo passa, está em **[O que é Free Flow e como funciona o pedágio sem cancela](O-QUE-E-FREE-FLOW.md)**.
 
@@ -59,9 +59,9 @@ A explicação completa, com o passo a passo do pórtico, prazos, descontos e o 
 | Página | O que responde |
 |---|---|
 | [Rodovias com Free Flow no Brasil: lista completa e atualizada](RODOVIAS-COM-FREE-FLOW.md) | O mapa nacional pórtico a pórtico, por estado, mais os pórticos instalados que ainda não cobram |
-| [Concessionárias com Free Flow no Brasil: quem cobra o quê](CONCESSIONARIAS-FREE-FLOW.md) | As 19 concessionárias em operação, por grupo econômico, e por que o site de pagamento tem outro nome |
+| [Concessionárias com Free Flow no Brasil: quem cobra o quê](CONCESSIONARIAS-FREE-FLOW.md) | As 20 concessionárias em operação, por grupo econômico, e por que o site de pagamento tem outro nome |
 | [Free Flow da Motiva, ex-CCR](concessionarias/free-flow-motiva-ccr.md) | As três concessões do maior grupo, o Pedágio Digital, a janela de reentrada e a regra da moto na Dutra |
-| [Free Flow da Ecovias](concessionarias/free-flow-ecovias.md) | A pioneira estadual paulista, os seis pórticos, a mudança de endereço e de prazo, e o Anchieta-Imigrantes |
+| [Free Flow da Ecovias](concessionarias/free-flow-ecovias.md) | A pioneira estadual paulista, os seis pórticos do noroeste, a mudança de endereço e de prazo, e os quatro do Anchieta-Imigrantes, desde 1º de dezembro de 2026 |
 | [Free Flow da CSG](concessionarias/free-flow-csg.md) | Os seis pórticos gaúchos, o primeiro pórtico estadual do país, o caminho do motociclista e o Bloco 3 |
 | [Free Flow do Grupo EPR](concessionarias/free-flow-epr.md) | As três concessões que já cobram, o pagamento na praça física e a regra do eixo suspenso com MDF-e |
 | [Free Flow da Rota Verde Goiás](concessionarias/free-flow-rota-verde.md) | Os 11 pórticos em 7 pontos, os pares por sentido, a isenção de moto e por que a concessionária não vende tag |
@@ -72,7 +72,7 @@ A explicação completa, com o passo a passo do pórtico, prazos, descontos e o 
 | [Free Flow no Rodoanel Norte](concessionarias/free-flow-rodoanel-norte.md) | Os 2 pórticos da Via SP Serra, por que só o Trecho Norte cobra, por que aqui a moto paga e o WhatsApp oficial |
 | [Free Flow na Via Dutra (BR-116)](rodovias/free-flow-dutra.md) | Os 21 pontos de cobrança, a regra da expressa e da marginal, o cálculo da tarifa e a praça de Arujá |
 | [Free Flow na Rio-Santos (BR-101)](rodovias/free-flow-rio-santos.md) | Os pórticos de Itaguaí, Mangaratiba e Paraty, quem é isento, totens e rede credenciada |
-| [Free Flow no Sistema Anchieta-Imigrantes](rodovias/free-flow-anchieta-imigrantes.md) | Por que ainda não cobra, onde ficam os pórticos, o que muda quando começar e a linha do tempo dos adiamentos |
+| [Free Flow no Sistema Anchieta-Imigrantes](rodovias/free-flow-anchieta-imigrantes.md) | Os quatro pórticos que cobram desde 1º de dezembro de 2026, o que mudou na tarifa, como pagar sem tag e a isenção da subida para quem desceu em novembro |
 | [Free Flow na Tamoios (SP-099)](rodovias/free-flow-tamoios.md) | O pórtico do Contorno Sul, por que aqui a moto paga, tags aceitas pela ARTESP e os totens do SAU |
 | [Free Flow na Mogi-Bertioga (SP-098)](rodovias/free-flow-mogi-bertioga.md) | O ponto do km 92+740, as quatro rodovias da CNL, a isenção de motos e os pórticos de Itariri que não cobram |
 | [Free Flow na BR-376: a única rodovia com duas concessionárias](rodovias/free-flow-br-376.md) | Os 5 pórticos, os dois operadores, a janela de duas horas da PRVias e a divergência de Mauá da Serra |
@@ -92,7 +92,7 @@ A explicação completa, com o passo a passo do pórtico, prazos, descontos e o 
 | [Como pagar o pedágio Free Flow: todos os canais oficiais](docs/como-pagar.md) | O caminho com tag e sem tag, a tabela de canais por concessionária, o prazo e o que acontece se ele passar |
 | [Como consultar o Free Flow pela placa do carro](docs/consultar-pela-placa.md) | Os três caminhos de consulta, o roteador de rodovia para concessionária e como contestar uma cobrança |
 | [Como consultar o Free Flow no app CNH do Brasil](docs/consulta-app-cnh-do-brasil.md) | O passo a passo da consulta nacional, o que a tela mostra, os alertas do app e o que ele não faz |
-| [Sites e apps oficiais para pagar o Free Flow](docs/sites-e-apps-oficiais.md) | A lista verificada dos 33 canais legítimos, separada por governo, concessionária e operadora de tag |
+| [Sites e apps oficiais para pagar o Free Flow](docs/sites-e-apps-oficiais.md) | A lista verificada dos 34 canais legítimos, separada por governo, concessionária e operadora de tag |
 | [Passei num Free Flow sem tag: prazo e como pagar pela placa](docs/passei-sem-tag.md) | Por que passar sem tag não é infração, os três passos para resolver e o que você perde sem tag |
 | [Prazo para pagar o Free Flow: o que acontece depois dos 30 dias](docs/prazo-e-encargos.md) | A régua degrau por degrau, os encargos que incidem e por que duas normas contam o prazo de formas diferentes |
 | [Multa do Free Flow: valor, pontos na CNH e como recorrer](docs/multa-free-flow.md) | Quando a passagem vira infração do art. 209-A, quem multa, como cancelar, como pedir ressarcimento e como recorrer |
@@ -101,12 +101,12 @@ A explicação completa, com o passo a passo do pórtico, prazos, descontos e o 
 | [Novidades do Free Flow no Brasil](docs/novidades.md) | O que mudou e quando, com fonte oficial em cada nota, e as próximas datas a observar |
 | [História do Free Flow no Brasil: quando começou e todas as datas](docs/historia-do-free-flow-no-brasil.md) | A cronologia completa, do primeiro regulamento a hoje, os cinco marcos que mais importam e o que ainda está no calendário |
 | [Tag de Pedágio: o que é, como funciona e o que muda no Free Flow](TAG-DE-PEDAGIO.md) | O que é a tag, como o pórtico a lê, com tag e sem tag lado a lado, interoperabilidade, descontos e o que ela não resolve |
-| [Quais tags funcionam no Free Flow: a lista por concessionária](docs/tags-aceitas-no-free-flow.md) | A tabela de aceitação nas 19 concessionárias em operação, as cinco operadoras autorizadas pela ARTESP e onde a tag não entra |
+| [Quais tags funcionam no Free Flow: a lista por concessionária](docs/tags-aceitas-no-free-flow.md) | A tabela de aceitação nas 20 concessionárias em operação, as cinco operadoras autorizadas pela ARTESP e onde a tag não entra |
 | [Como funciona a cobrança da tag no Free Flow](docs/como-funciona-a-cobranca-da-tag.md) | O caminho do pórtico até a fatura, onde procurar cada passagem, as cinco situações que parecem erro e como contestar |
 | [Tag em moto, carro alugado e segundo veículo](docs/tag-em-moto-e-outros-veiculos.md) | Por que não existe tag para moto, onde a moto paga e onde é isenta, e a regra de uma tag por placa |
 | [Base legal do Free Flow: as leis e normas que sustentam o pedágio eletrônico](BASE-LEGAL-DO-FREE-FLOW.md) | O texto do art. 209-A, as duas condutas, o que os tribunais já decidiram, as onze normas da cadeia e o que cada uma garante a você |
 | [Golpe do falso pedágio: como identificar e o que fazer](docs/golpe-do-falso-pedagio.md) | As duas modalidades em circulação, o teste do endereço em dez segundos e o roteiro de quem já pagou |
-| [Homologação do Free Flow pela Senatran: o que é e quem já tem](docs/homologacao-senatran-free-flow.md) | Por que sistema não homologado não gera infração, e a lista das quatorze homologações publicadas |
+| [Homologação do Free Flow pela Senatran: o que é e quem já tem](docs/homologacao-senatran-free-flow.md) | Por que sistema não homologado não gera infração, a lista das dezesseis homologações localizadas e o caso do Rodoanel Norte, que perdeu e recuperou a homologação em seis dias |
 | [Cobrança indevida de pedágio: como contestar passo a passo](docs/cobranca-indevida-como-contestar.md) | O que é erro e o que só parece erro, onde contestar conforme quem cobrou e o que pedir |
 | [Sem Parar: quem é, o que faz e desde quando](SEM-PARAR.md) | Quem mantém este repositório, o que a plataforma resolve e quais são os canais oficiais |
 | [Metodologia e fontes: como esta base de dados é feita](docs/metodologia-e-fontes.md) | De onde vem cada dado, o que conta como um pórtico, o que fazemos quando duas fontes oficiais discordam e por que aqui não tem tarifa |
@@ -136,7 +136,7 @@ Novas páginas entram por pacote, e cada uma delas é linkada aqui.
 
 ## Rodovias com Free Flow no Brasil
 
-Rodovias com cobrança eletrônica **em operação**, ordenadas por estado. Gerada a partir de [`dados/rodovias-free-flow.csv`](dados/rodovias-free-flow.csv), atualizada em **9 de novembro de 2026**.
+Rodovias com cobrança eletrônica **em operação**, ordenadas por estado. Gerada a partir de [`dados/rodovias-free-flow.csv`](dados/rodovias-free-flow.csv), atualizada em **1º de dezembro de 2026**.
 
 | UF | Rodovia | Trecho e pórticos | Concessionária | Pórticos | Desde | Pagar |
 |---|---|---|---|:---:|:---:|---|
@@ -146,9 +146,11 @@ Rodovias com cobrança eletrônica **em operação**, ordenadas por estado. Gera
 | SP | **SP-088** Pedro Eroles (Mogi-Dutra) | Arujá (km 037) e Mogi das Cruzes (km 041) | Concessionária Novo Litoral (CNL) | 2 | 01/11/2025 | [pagar](https://cnl.pedagioeletronico.com.br) |
 | SP | **SP-098** Dom Paulo Rolim Loureiro (Mogi-Bertioga) | Bertioga (km 092+740) | Concessionária Novo Litoral (CNL) | 1 | 01/11/2025 | [pagar](https://cnl.pedagioeletronico.com.br) |
 | SP | **SP-099** Rodovia dos Tamoios - Contorno Sul | Contorno Sul, km 13+500, Caraguatatuba (ligação Caraguatatuba-São Sebastião) | Concessionária Tamoios | 1 | 18/11/2024 | [pagar](https://freeflowtamoios.com.br) |
+| SP | **SP-150** Via Anchieta (Sistema Anchieta-Imigrantes) | km 33, um pórtico por sentido; substitui a praça de Riacho Grande (km 31) | Ecovias dos Imigrantes | 2 | 01/12/2026 | [pagar](https://freeflow.ecovias.com.br/onde-tem-pedagio-eletronico-no-sistema-ecovias/ecovias-imigrantes/) |
+| SP | **SP-160** Rodovia dos Imigrantes (Sistema Anchieta-Imigrantes) | km 29 no sentido litoral e km 37,3 no sentido capital; substitui a praça de Piratininga (km 32) | Ecovias dos Imigrantes | 2 | 01/12/2026 | [pagar](https://freeflow.ecovias.com.br/onde-tem-pedagio-eletronico-no-sistema-ecovias/ecovias-imigrantes/) |
 | SP | **SP-270** Raposo Tavares | São Roque (km 48), Alumínio/Sorocaba (km 83) e Araçoiaba da Serra (km 111) | Motiva Sorocabana (CCR Sorocabana) | 3 | 01/10/2025 | [pagar](https://rodovias.motiva.com.br/sorocabana/freeflow/) |
 | SP | **SP-323** José Della Vechia | Monte Alto (km 19+081) | Ecovias Noroeste Paulista | 1 | 01/11/2026 | [pagar](https://freeflow.eco.br) |
-| SP | **SP-326** Brigadeiro Faria Lima | Dobrada (km 307, desde 01/11/2025) e Taiúva (km 357, desde 01/12/2025); Colina (km 407+479) anunciado para 01/12/2026 | Ecovias Noroeste Paulista | 2 | 01/11/2025 | [pagar](https://freeflow.eco.br) |
+| SP | **SP-326** Brigadeiro Faria Lima | Dobrada (km 307, desde 01/11/2025) e Taiúva (km 357, desde 01/12/2025); Colina (km 407+300 e 407+600) autorizado pela ARTESP para 01/12/2026, sem confirmação do início | Ecovias Noroeste Paulista | 2 | 01/11/2025 | [pagar](https://freeflow.eco.br) |
 | SP | **SP-333** Laurentino Mascari / Carlos Tonanni | Itápolis (km 179) e Jaboticabal (km 110) | Ecovias Noroeste Paulista | 2 | 04/09/2024 | [pagar](https://freeflow.eco.br) |
 | SP | **SP-351** Comendador Pedro Monteleone | Pirangi (km 184+281) | Ecovias Noroeste Paulista | 1 | 01/11/2026 | [pagar](https://freeflow.eco.br) |
 | PR | **BR-163** Lote Iguaçu | Santa Lúcia (km 154 e km 156,1), Oeste do Paraná | EPR Iguaçu | 2 | 23/02/2026 | [pagar](https://www.eprpedagioeletronico.com.br) |
@@ -175,13 +177,13 @@ Rodovias com cobrança eletrônica **em operação**, ordenadas por estado. Gera
 | MT | **MT-130** Rota dos Grãos | Primavera do Leste a Paranatinga, 140,6 km; do km 133,6 ao km 247,7; substitui as duas praças físicas | Concessionária de Rodovias Rota dos Grãos | 6 | 10/10/2026 | [pagar](https://pedagioeletronico.rotadosgraos130.com.br) |
 | MT | **MT-326** Rota da Integração | km 190, no mesmo contrato da MT-020 | CS Rodovias Rota da Integração | 1 | 14/10/2026 | [pagar](https://pedagioeletronico.csrodoviasrotadaintegracao.com.br/inicio) |
 
-**Total de 105 pórticos em operação.** Alguns pórticos instalados nessas mesmas rodovias operam apenas como monitoramento de tráfego, sem cobrança. Eles não entram nesta contagem, e agora têm registro próprio em [`dados/porticos-free-flow.csv`](dados/porticos-free-flow.csv), com o mapa completo em [Rodovias com Free Flow no Brasil](RODOVIAS-COM-FREE-FLOW.md).
+**Total de 109 pórticos em operação.** Alguns pórticos instalados nessas mesmas rodovias operam apenas como monitoramento de tráfego, sem cobrança. Eles não entram nesta contagem, e agora têm registro próprio em [`dados/porticos-free-flow.csv`](dados/porticos-free-flow.csv), com o mapa completo em [Rodovias com Free Flow no Brasil](RODOVIAS-COM-FREE-FLOW.md).
 
-As 19 concessionárias responsáveis por esses pórticos se distribuem em **nove grupos econômicos identificados**, mais quatro que não divulgam o controlador, e a Motiva, ex-CCR, sozinha opera mais de um quarto dos pórticos.
+As 20 concessionárias responsáveis por esses pórticos se distribuem em **nove grupos econômicos identificados**, mais quatro que não divulgam o controlador, e a Motiva, ex-CCR, sozinha opera mais de um quarto dos pórticos.
 
 **Os oito estados com Free Flow ativo têm página própria**, com os pórticos um a um, quem cobra, onde pagar e as regras que mudam de um para outro: [São Paulo](estados/free-flow-sp.md), [Paraná](estados/free-flow-pr.md), [Goiás](estados/free-flow-go.md), [Minas Gerais](estados/free-flow-mg.md), [Rondônia](estados/free-flow-ro.md), [Rio Grande do Sul](estados/free-flow-rs.md), [Rio de Janeiro](estados/free-flow-rj.md) e [Mato Grosso](estados/free-flow-mt.md). Quem é quem, e por que o site onde você paga costuma ter outro nome, está em **[Concessionárias com Free Flow no Brasil](CONCESSIONARIAS-FREE-FLOW.md)**.
 
-**Procurando pela sua cidade?** A lista dos **66 municípios com pórtico de cobrança** está em **[Free Flow por município](FREE-FLOW-POR-MUNICIPIO.md)**, com a rodovia, o quilômetro e quem cobra em cada um. Os 12 pórticos das MT-130, MT-020 e MT-326 ainda não têm município divulgado pelas concessionárias e aparecem num bloco próprio da lista. Fora desses trechos, se a sua cidade não estiver lá, não existe cobrança de Free Flow nela.
+**Procurando pela sua cidade?** A lista dos **67 municípios com pórtico de cobrança** está em **[Free Flow por município](FREE-FLOW-POR-MUNICIPIO.md)**, com a rodovia, o quilômetro e quem cobra em cada um. Os 12 pórticos das MT-130, MT-020 e MT-326 ainda não têm município divulgado pelas concessionárias e aparecem num bloco próprio da lista. Fora desses trechos, se a sua cidade não estiver lá, não existe cobrança de Free Flow nela.
 
 ### Onde o Free Flow ainda vai chegar
 
@@ -191,8 +193,6 @@ Trechos com Free Flow **previsto** ou com início **adiado**. Nenhum deles cobra
 |---|---|---|:---:|---|
 | SP | **SP-079** Tenente Celestino Américo (Rota Sorocabana, 2ª etapa) | Motiva Sorocabana (CCR Sorocabana) | **adiado** | Piedade e Tapiraí (km 114, 138 e 193); pórticos instalados, hoje só monitoramento |
 | SP | **SP-139** Rota Sorocabana - 2ª etapa | Motiva Sorocabana (CCR Sorocabana) | **adiado** | São Miguel Arcanjo (km 110); pórtico instalado, hoje só monitoramento |
-| SP | **SP-150** Via Anchieta (Sistema Anchieta-Imigrantes) | Ecovias dos Imigrantes | **adiado** | km 33, descida e subida da serra; praça física do km 31 (Riacho Grande) segue em operação |
-| SP | **SP-160** Rodovia dos Imigrantes (Sistema Anchieta-Imigrantes) | Ecovias dos Imigrantes | **adiado** | km 29 na descida, hoje só monitoramento; na subida, pórtico instalado no km 37,3 em 29/10/2026; a concessionária estima começar até 14/12/2026, sem data confirmada |
 | SP | **SP-250** Bunjiro Nakao (Rota Sorocabana, 2ª etapa) | Motiva Sorocabana (CCR Sorocabana) | **adiado** | Ibiúna (km 56), Piedade (km 93), Pilar do Sul (km 122) e Capão Bonito (km 162 e 188) |
 | SP | **SP-264** João Leme dos Santos (Rota Sorocabana, 2ª etapa) | Motiva Sorocabana (CCR Sorocabana) | **adiado** | Salto de Pirapora (km 114 e km 230); pórticos instalados, hoje só monitoramento |
 | SP | **SP-280** Nova Raposo | Ecovias Raposo Castello | previsto | Castello Branco e Raposo Tavares, RMSP; primeiros pórticos a partir de 2026 |
@@ -233,7 +233,7 @@ O guia completo, com o de-para de concessionária para canal oficial, está em *
 >
 > Nenhum canal de governo recebe pagamento nem pede dados de cartão. ANTT, CNH do Brasil, Portal Senatran e Siga Fácil apenas mostram a passagem e encaminham à concessionária.
 >
-> A lista verificada de canais legítimos está em [Sites e apps oficiais para pagar o Free Flow](docs/sites-e-apps-oficiais.md) e no dado bruto em [`dados/canais-oficiais-pagamento.csv`](dados/canais-oficiais-pagamento.csv), com **30 canais** conferidos um a um. Como reconhecer uma página falsa pelo endereço, em dez segundos, está em [Golpe do falso pedágio](docs/golpe-do-falso-pedagio.md).
+> A lista verificada de canais legítimos está em [Sites e apps oficiais para pagar o Free Flow](docs/sites-e-apps-oficiais.md) e no dado bruto em [`dados/canais-oficiais-pagamento.csv`](dados/canais-oficiais-pagamento.csv), com **34 canais** conferidos um a um. Como reconhecer uma página falsa pelo endereço, em dez segundos, está em [Golpe do falso pedágio](docs/golpe-do-falso-pedagio.md).
 
 ---
 
@@ -343,11 +343,11 @@ Todo o conteúdo deste repositório nasce de oito bases públicas em **CSV**, so
 | [`rodovias-free-flow`](dados/rodovias-free-flow.csv) | Inventário nacional de rodovias com Free Flow ativo, previsto ou adiado | 53 |
 | [`concessionarias-free-flow`](dados/concessionarias-free-flow.csv) | Quem opera cada trecho, com plataforma de pagamento e canais | 26 |
 | [`porticos-free-flow`](dados/porticos-free-flow.csv) | Inventário pórtico a pórtico, com município, quilômetro, sentido e situação | 84 |
-| [`canais-oficiais-pagamento`](dados/canais-oficiais-pagamento.csv) | Lista verificada de canais legítimos de consulta e pagamento | 33 |
-| [`tags-aceitas-free-flow`](dados/tags-aceitas-free-flow.csv) | Aceitação de tag por concessionária, com regime de autorização, operadoras publicadas e descontos | 19 |
+| [`canais-oficiais-pagamento`](dados/canais-oficiais-pagamento.csv) | Lista verificada de canais legítimos de consulta e pagamento | 34 |
+| [`tags-aceitas-free-flow`](dados/tags-aceitas-free-flow.csv) | Aceitação de tag por concessionária, com regime de autorização, operadoras publicadas e descontos | 20 |
 | [`base-legal-free-flow`](dados/base-legal-free-flow.csv) | As leis, resoluções e portarias que sustentam o Free Flow, com o que cada uma define | 13 |
-| [`homologacao-senatran-free-flow`](dados/homologacao-senatran-free-flow.csv) | Homologações de sistema de livre passagem pela Senatran, com número e data de portaria | 15 |
-| [`linha-do-tempo-free-flow`](dados/linha-do-tempo-free-flow.csv) | Cronologia do Free Flow no Brasil, do primeiro regulamento às datas ainda marcadas | 57 |
+| [`homologacao-senatran-free-flow`](dados/homologacao-senatran-free-flow.csv) | Homologações de sistema de livre passagem pela Senatran, com número e data de portaria | 16 |
+| [`linha-do-tempo-free-flow`](dados/linha-do-tempo-free-flow.csv) | Cronologia do Free Flow no Brasil, do primeiro regulamento às datas ainda marcadas | 63 |
 
 O dicionário de dados, com o significado de cada coluna e os valores aceitos, está em **[`dados/README.md`](dados/README.md)**.
 
@@ -418,7 +418,7 @@ Se preferir, a contratação também pode ser feita pelo SuperApp Sem Parar.
 
 <br>
 
-<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 17 de novembro de 2026.</sub>
+<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 1º de dezembro de 2026.</sub>
 
 <sub><strong>Você com mais tempo para o que importa.</strong> #TudoProSeuCarro</sub>
 
