@@ -2,14 +2,14 @@
 
 **Esta é a linha do tempo do pedágio eletrônico brasileiro: cada mudança confirmada em pórtico, prazo ou regra entra aqui com data, resumo e fonte oficial linkada.** As notas ficam em ordem do mais recente para o mais antigo. Mudanças de status de rodovia entram em até 72 horas após o fato confirmado, e a base de dados é corrigida no mesmo movimento.
 
-> Última verificação em 17 de novembro de 2026.
+> Última verificação em 1º de dezembro de 2026.
 > Parte do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](../README.md). Termos técnicos estão no [glossário](glossario.md), a cronologia consolidada em [História do Free Flow no Brasil](historia-do-free-flow-no-brasil.md) e o método de levantamento em [Metodologia e fontes](metodologia-e-fontes.md).
 
 ---
 
 ## O que está valendo agora, em três linhas
 
-1. **105 pórticos de cobrança em operação**, em 34 rodovias, 19 concessionárias e 8 estados: GO, MG, MT, PR, RJ, RO, RS e SP.
+1. **109 pórticos de cobrança em operação**, em 36 rodovias, 20 concessionárias e 8 estados: GO, MG, MT, PR, RJ, RO, RS e SP. O mais novo é o Sistema Anchieta-Imigrantes, desde 1º de dezembro de 2026.
 2. **A janela de regularização sem penalidade de trânsito terminou em 16 de novembro de 2026, sem prorrogação.** Desde 17 de novembro, tarifa não paga no prazo volta a gerar a infração do art. 209-A.
 3. **O app CNH do Brasil já mostra passagens de Free Flow**, de rodovias federais, estaduais e municipais integradas.
 4. **A Senatran começou a homologar os sistemas**, e sistema não homologado não gera a infração do art. 209-A. A lista está em [Homologação do Free Flow pela Senatran](homologacao-senatran-free-flow.md).
@@ -17,6 +17,38 @@
 ---
 
 ## 2026
+
+### 1º de dezembro de 2026: o Sistema Anchieta-Imigrantes começa a cobrar
+
+À 0h de 1º de dezembro de 2026, a **Ecovias dos Imigrantes** passou a cobrar em **quatro pórticos**: dois no **km 33 da Via Anchieta**, um por sentido, um no **km 29 da Rodovia dos Imigrantes**, sentido litoral, e um no **km 37,3**, sentido capital. As praças de **Riacho Grande** e **Piratininga** deixaram de cobrar e ficam no lugar, por enquanto, como apoio à Operação Comboio. O total nacional vai a **109 pórticos**, em **36 rodovias** e **20 concessionárias**, e São Paulo, a 42.
+
+**O que muda para quem dirige.** A tarifa, antes cobrada só na descida, agora é dividida entre descida e subida. Segundo a concessionária, **não há desconto para usuário frequente**: os pórticos mantêm as condições das praças. Sem tag, o prazo é de 30 dias, por Pix ou cartão, a partir da página oficial da concessionária ou nos totens. Motos seguem isentas. E quem pagou a descida nas praças entre 15 e 30 de novembro **não paga a subida** até 28 de fevereiro de 2027, sem cadastro.
+
+**Por que só agora entra na contagem.** A ARTESP autorizou o início em reunião do Conselho Diretor de 27 de novembro, e a ata saiu no Diário Oficial do Estado em 30 de novembro. A confirmação de que a cobrança começou veio da própria concessionária, que passou a listar os quatro pórticos como em operação, e do portal Siga Fácil, atualizado depois da 0h. Foram cinco meses de adiamentos desde a primeira data, 1º de julho.
+
+Fonte: [Ecovias Imigrantes, Free Flow](https://freeflow.ecovias.com.br/onde-tem-pedagio-eletronico-no-sistema-ecovias/ecovias-imigrantes/), [Ecovias, dúvidas do Free Flow](https://freeflow.ecovias.com.br/duvidas/), [Siga Fácil](https://www.sigafacil.sp.gov.br), [Atlas Público, sobre a ata da ARTESP](https://atlaspublico.com.br/estados/sp/noticias/artesp-autoriza-free-flow-no-sistema-anchieta-imigrantes-em-106260) e [Metrópoles](https://www.metropoles.com/sao-paulo/free-flow-comeca-a-operar-no-sistema-anchieta-imigrantes-nesta-terca-feira). Afeta: [Free Flow no Sistema Anchieta-Imigrantes](../rodovias/free-flow-anchieta-imigrantes.md), [Free Flow em São Paulo](../estados/free-flow-sp.md), [Free Flow da Ecovias](../concessionarias/free-flow-ecovias.md), [`dados/porticos-free-flow.csv`](../dados/porticos-free-flow.csv), [`dados/rodovias-free-flow.csv`](../dados/rodovias-free-flow.csv), [`dados/concessionarias-free-flow.csv`](../dados/concessionarias-free-flow.csv) e [`dados/tags-aceitas-free-flow.csv`](../dados/tags-aceitas-free-flow.csv).
+
+### 30 de novembro de 2026: a ARTESP autoriza o pórtico de Colina, ainda sem confirmação do início
+
+A **Deliberação ARTESP nº 927**, aprovada na reunião do Conselho Diretor de 30 de novembro, autorizou a **Ecovias Noroeste Paulista** a começar a cobrar em **Colina**, na **SP-326**, em 1º de dezembro de 2026, com um pórtico por sentido, nos km 407+300 e 407+600, no lugar da praça física.
+
+**Autorização ainda não é cobrança confirmada.** Até a revisão de 1º de dezembro, nenhuma fonte posterior ao início confirmava que o pórtico estava cobrando, e o portal Siga Fácil não listava Colina em operação. Por isso o ponto segue fora da contagem, como `anunciado` na linha do tempo, e entra assim que houver confirmação.
+
+Fonte: [Atlas Público, sobre a ata da ARTESP](https://atlaspublico.com.br/estados/sp/noticias/artesp-autoriza-cobranca-free-flow-em-colina-a-partir-de-1-106261). Afeta: [`dados/linha-do-tempo-free-flow.csv`](../dados/linha-do-tempo-free-flow.csv) e [Free Flow da Ecovias](../concessionarias/free-flow-ecovias.md).
+
+### 10 a 16 de novembro de 2026: o Rodoanel Norte perde e recupera a homologação
+
+A **Portaria Senatran nº 982**, publicada em 10 de novembro de 2026, **revogou a homologação** do sistema de Free Flow da Concessionária Rodoanel Norte SPE S.A., a **Via SP Serra**. A **Portaria nº 993**, publicada em 16 de novembro, **homologou o sistema de novo**. A portaria de revogação não declara o motivo.
+
+**O que isso muda.** A tarifa do Rodoanel Norte continuou devida. O que a homologação decide é se o registro da passagem serve para a infração do art. 209-A, e a nova portaria diz que o envio do histórico de passagens não convalida, por si, autos de infração. É o primeiro caso de homologação revogada desde que a Senatran começou a publicá-las.
+
+Fonte: [Portaria Senatran nº 982/2026](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria9822026.pdf) e [Portaria Senatran nº 993/2026](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria9932026.pdf). Afeta: [Homologação do Free Flow pela Senatran](homologacao-senatran-free-flow.md), [Free Flow no Rodoanel Norte](../concessionarias/free-flow-rodoanel-norte.md), [`dados/homologacao-senatran-free-flow.csv`](../dados/homologacao-senatran-free-flow.csv) e [`dados/linha-do-tempo-free-flow.csv`](../dados/linha-do-tempo-free-flow.csv).
+
+### 23 de outubro de 2026: a Senatran homologa o sistema da Elovias
+
+A **Portaria Senatran nº 883**, de 14 de outubro de 2026, publicada em edição extra do Diário Oficial de 23 de outubro, homologou o sistema de Free Flow da **Elovias**, que começaria a cobrar no km 831 da BR-040, em Simão Pereira (MG), em 16 de novembro. A portaria não constava da revisão anterior deste repositório e foi localizada na varredura de 1º de dezembro. É a décima sexta homologação da base.
+
+Fonte: [Portaria Senatran nº 883/2026](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria8832026.pdf). Afeta: [Homologação do Free Flow pela Senatran](homologacao-senatran-free-flow.md), [Free Flow em Minas Gerais](../estados/free-flow-mg.md) e [`dados/homologacao-senatran-free-flow.csv`](../dados/homologacao-senatran-free-flow.csv).
 
 ### 17 de novembro de 2026: a janela de regularização termina sem prorrogação
 
@@ -386,8 +418,7 @@ Fonte: [ANTT](https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias/free-flow-
 
 | Quando | O que acontece | Onde |
 |---|---|---|
-| 1º de dezembro de 2026 | Início anunciado do pórtico de Colina, na SP-326 | SP, Ecovias Noroeste Paulista |
-| Até 14 de dezembro de 2026 | Início estimado pela concessionária para o Sistema Anchieta-Imigrantes, com o pórtico da subida já instalado no km 37,3; depende de autorização da ARTESP | SP, Ecovias dos Imigrantes |
+| 1º de dezembro de 2026 | Início do pórtico de Colina, na SP-326, autorizado pela ARTESP; entra na contagem quando a cobrança for confirmada | SP, Ecovias Noroeste Paulista |
 | Dezembro de 2026 | Free Flow previsto em contrato na BR-116 e BR-251, norte de Minas | MG, Ecovias das Gerais |
 | 17 de dezembro de 2026 | Leilão da Rota Agro Central, na B3 | MT e RO, ANTT |
 | 18 de dezembro de 2026 | Leilão da Rota 2 de Julho, na B3 | BA, ANTT |

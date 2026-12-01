@@ -4,7 +4,7 @@
 
 Esta página reúne a cronologia completa, do primeiro regulamento à data mais recente, com fonte oficial em cada marco. É a linha do tempo estável do sistema. O que mudou nas últimas semanas fica em [Novidades do Free Flow no Brasil](novidades.md), que é a página viva.
 
-> Publicado em 26 de agosto de 2026. Última atualização em 17 de novembro de 2026.
+> Publicado em 26 de agosto de 2026. Última atualização em 1º de dezembro de 2026.
 > Parte do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](../README.md). Base de dados em [`dados/linha-do-tempo-free-flow.csv`](../dados/linha-do-tempo-free-flow.csv), com 54 marcos datados.
 
 ---
@@ -125,20 +125,27 @@ Foi o ano em que o Free Flow deixou de ser um caso isolado e passou a existir em
 | 25/09/2026 | O **TCU mantém a cobrança** na BR-060/364 e arquiva a representação contra a autorização da ANTT | GO e MT, BR-060 e BR-364 |
 | 10/10/2026 | A **Rota dos Grãos** começa a cobrar em seis pórticos na MT-130, no lugar das duas praças físicas | MT, MT-130 |
 | 14/10/2026 | A **Rota da Integração** começa a cobrar em seis pórticos nas MT-020 e MT-326 | MT, MT-020 e MT-326 |
+| 23/10/2026 | A Senatran **homologa** o sistema da Elovias, pela Portaria nº 883 | MG, BR-040 |
 | 29/10/2026 | O pórtico da Imigrantes sentido capital é **instalado no km 37,3**, ainda sem cobrança | SP, SP-160 |
 | 01/11/2026 | A Ecovias Noroeste Paulista troca as praças de **Pirangi e Monte Alto** por pórticos | SP, SP-351 e SP-323 |
 | 04/11/2026 | O pórtico da Elovias na BR-040 é **adiado** no dia em que começaria | MG, BR-040 |
 | 04/11/2026 | A ANTT **autoriza** o Free Flow no ponto P3A da BR-040, em Simão Pereira, no lugar da praça P3 | MG, BR-040 |
+| 10/11/2026 | A Senatran **revoga** a homologação do Rodoanel Norte, pela Portaria nº 982 | SP, SP-021 |
 | 16/11/2026 | A Elovias **começa a cobrar** no km 831 da BR-040, em Simão Pereira, e a praça do km 819,3 é desativada | MG, BR-040 |
 | 16/11/2026 | Termina, **sem prorrogação**, a janela de regularização da Deliberação CONTRAN nº 277/2026 | Nacional |
+| 16/11/2026 | O Rodoanel Norte é **homologado de novo**, pela Portaria nº 993 | SP, SP-021 |
+| 27/11/2026 | A ARTESP **autoriza** o Sistema Anchieta-Imigrantes a começar em 1º de dezembro | SP, SP-150 e SP-160 |
+| 01/12/2026 | O **Sistema Anchieta-Imigrantes começa a cobrar** em quatro pórticos, no lugar das praças de Riacho Grande e Piratininga | SP, SP-150 e SP-160 |
 
-Três leituras que a tabela não entrega sozinha:
+Quatro leituras que a tabela não entrega sozinha:
 
 **Rondônia é o único caso do país em que a cobrança começou, parou e voltou.** Foram catorze dias de suspensão por liminar, entre 29 de janeiro e 12 de fevereiro de 2026. As passagens ocorridas durante a suspensão **não geram tarifa devida**, e a retomada valeu daqui para a frente, sem cobrança retroativa. É informação que quase ninguém reúne, e está em [Free Flow em Rondônia](../estados/free-flow-ro.md).
 
 **O Paraná fez em quatro meses o que outros estados fizeram em três anos.** Todos os 14 pórticos paranaenses entraram em operação entre fevereiro e junho de 2026, e o estado saiu de zero para o segundo lugar nacional nesse intervalo. Veja [Free Flow no Paraná](../estados/free-flow-pr.md).
 
 **Mato Grosso entrou pela porta que ninguém estava olhando.** O calendário apontava a MT-130, em 10 de outubro, como a estreia mato-grossense. Quem chegou primeiro foi a Way-364, na BR-364, em 7 de setembro, numa concessão que atravessa a divisa e cobra também em Goiás. A MT-130 cumpriu a data, em 10 de outubro, e a Rota da Integração veio quatro dias depois: em pouco mais de um mês o estado foi de zero a 14 pórticos e empatou com Paraná e Goiás. É também o exemplo da regra que este repositório aplica desde a primeira versão: data anunciada é promessa, e o mapa muda pelo que é confirmado, não pelo que foi agendado. A BR-040, adiada no dia em que começaria e cobrando doze dias depois, mostra o outro lado da mesma regra.
+
+**O Sistema Anchieta-Imigrantes é o adiamento mais longo do mapa.** A primeira data era 1º de julho de 2026; vieram 1º de agosto, um adiamento sem data, a realocação do pórtico da subida e uma estimativa para 14 de dezembro. A cobrança começou em 1º de dezembro, cinco meses depois, e só então o repositório mudou o status. O caso inteiro está em [Free Flow no Sistema Anchieta-Imigrantes](../rodovias/free-flow-anchieta-imigrantes.md).
 
 **A consulta nacional de 24 de agosto fechou uma lacuna de três anos.** Até ela, descobrir se você tinha passado por um pórtico exigia saber qual concessionária administrava aquele trecho e procurar o canal dela. O app CNH do Brasil passou a reunir as passagens de rodovias federais, estaduais e municipais integradas, com 14 concessionárias na estreia. Ele mostra, alerta e encaminha, mas **não recebe pagamento**. O passo a passo está em [Como consultar o Free Flow no app CNH do Brasil](consulta-app-cnh-do-brasil.md).
 
@@ -164,8 +171,7 @@ Datas anunciadas ou previstas em norma. **Anúncio de início de cobrança é pr
 
 | Quando | O que acontece | Situação |
 |---|---|---|
-| 01/12/2026 | Início anunciado do pórtico de Colina, na SP-326 | Anunciado |
-| Até 14/12/2026 | Início estimado pela concessionária para o Sistema Anchieta-Imigrantes, na abertura da Operação Verão | Estimativa |
+| 01/12/2026 | Início do pórtico de Colina, na SP-326, autorizado pela ARTESP e ainda sem confirmação de que a cobrança começou | Anunciado |
 | 17/12/2026 | Leilão da Rota Agro Central, na B3 | Anunciado |
 | 18/12/2026 | Leilão da Rota 2 de Julho, na B3 | Anunciado |
 
@@ -192,7 +198,7 @@ O pórtico de Antônio Prado, na ERS-122, no km 108,3, ligado em 15 de dezembro 
 <details>
 <summary><strong>Quantos pórticos de Free Flow existem hoje no Brasil?</strong></summary>
 
-Em 17 de novembro de 2026 são **105 pórticos de cobrança em operação**, distribuídos por 34 rodovias, 19 concessionárias e oito estados: GO, MG, MT, PR, RJ, RO, RS e SP. O número muda com frequência, e o valor vigente fica sempre no [README](../README.md). O mapa pórtico a pórtico está em [Rodovias com Free Flow no Brasil](../RODOVIAS-COM-FREE-FLOW.md), e o critério de contagem está declarado em [Metodologia e fontes](metodologia-e-fontes.md).
+Em 1º de dezembro de 2026 são **109 pórticos de cobrança em operação**, distribuídos por 36 rodovias, 20 concessionárias e oito estados: GO, MG, MT, PR, RJ, RO, RS e SP. O número muda com frequência, e o valor vigente fica sempre no [README](../README.md). O mapa pórtico a pórtico está em [Rodovias com Free Flow no Brasil](../RODOVIAS-COM-FREE-FLOW.md), e o critério de contagem está declarado em [Metodologia e fontes](metodologia-e-fontes.md).
 </details>
 
 <details>
