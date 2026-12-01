@@ -4,7 +4,7 @@
 
 Minas é o estado com o maior número de concessões operando 100% em pedágio eletrônico, sem uma única cabine.
 
-> Publicado em 26 de agosto de 2026. Última atualização em 17 de novembro de 2026.
+> Publicado em 26 de agosto de 2026. Última atualização em 1º de dezembro de 2026.
 > Parte do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](../README.md). Base de dados em [`dados/porticos-free-flow.csv`](../dados/porticos-free-flow.csv).
 
 ---
@@ -129,6 +129,8 @@ A EPR Sul de Minas oferece modalidade pré-paga no aplicativo, com resgate do sa
 A **Elovias** administra a BR-040/495 entre Juiz de Fora e o Rio de Janeiro desde novembro de 2025. Em **16 de novembro de 2026**, à 0h, o pórtico do **km 831, em Simão Pereira**, começou a cobrar, no lugar da praça física do km 819,3, no mesmo município. A ANTT autorizou a troca pela **Deliberação nº 310, de 4 de novembro de 2026**, que proíbe a operação simultânea dos dois pontos: a praça saiu quando o pórtico entrou. O início chegou a ser adiado uma vez, no próprio dia 4 de novembro.
 
 **O ponto mudou de lugar antes de existir.** O contrato da Elovias previa o pórtico no km 3, em Comendador Levy Gasparian, já no Rio de Janeiro. As prefeituras das duas cidades fecharam acordo numa audiência de conciliação do Ministério Público Federal, com a ANTT e a concessionária, e o pórtico foi para o km 831, ainda em Minas. É o primeiro Free Flow da BR-040 e o primeiro da Zona da Mata mineira.
+
+O sistema da Elovias foi homologado pela Senatran pela [Portaria nº 883](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria8832026.pdf), de 14 de outubro de 2026, publicada em edição extra do Diário Oficial de 23 de outubro, antes de o pórtico começar a cobrar.
 
 Sem tag, o pagamento é feito em até 30 dias no [pedagioeletronico.elovias.com.br](https://pedagioeletronico.elovias.com.br), com consulta por placa, conta única, Pix e cartão, no aplicativo da Elovias ou nos totens de quatro bases de atendimento da concessionária. Com tag, a cobrança é automática.
 

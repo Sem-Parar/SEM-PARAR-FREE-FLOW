@@ -2,9 +2,9 @@
 
 **Todo sistema de Free Flow no Brasil precisa ser homologado pela Secretaria Nacional de Trânsito. A exigência vem da Portaria Senatran nº 442/2025, e o efeito é direto: pelo art. 8º, § 2º, sistema não homologado não pode ser usado para identificar o veículo para fins de infração, o que afasta a aplicação do art. 209-A do Código de Trânsito Brasileiro. A tarifa continua devida de qualquer forma, porque é obrigação civil. O que a falta de homologação derruba é a multa.**
 
-A Senatran começou a publicar as homologações no fim de julho de 2026. Esta página reúne as **quinze** que localizamos, com número e data de portaria.
+A Senatran começou a publicar as homologações no fim de julho de 2026. Esta página reúne as **dezesseis** que localizamos, com número e data de portaria, e registra o primeiro caso de homologação revogada, a do Rodoanel Norte.
 
-> Publicado em 26 de agosto de 2026. Última atualização em 9 de novembro de 2026.
+> Publicado em 26 de agosto de 2026. Última atualização em 1º de dezembro de 2026.
 > Parte do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](../README.md). Base de dados em [`dados/homologacao-senatran-free-flow.csv`](../dados/homologacao-senatran-free-flow.csv).
 
 ---
@@ -14,6 +14,7 @@ A Senatran começou a publicar as homologações no fim de julho de 2026. Esta p
 - [O que a homologação significa](#o-que-a-homologação-significa)
 - [Quem já foi homologado](#quem-já-foi-homologado)
 - [Homologação não é início de cobrança](#homologação-não-é-início-de-cobrança)
+- [Homologação pode ser revogada?](#homologação-pode-ser-revogada)
 - [A segunda proteção, menos conhecida](#a-segunda-proteção-menos-conhecida)
 - [O que a homologação não é](#o-que-a-homologação-não-é)
 - [Como conferir a situação de um trecho](#como-conferir-a-situação-de-um-trecho)
@@ -42,7 +43,7 @@ Duas ressalvas honestas, porque elas mudam o alcance disso:
 
 ## Quem já foi homologado
 
-Homologações localizadas na página de portarias da Senatran, verificadas em **9 de novembro de 2026**. Ordenadas por data de publicação.
+Homologações localizadas na página de portarias da Senatran, verificadas em **1º de dezembro de 2026**. Ordenadas por data de publicação.
 
 | Concessionária | Como aparece no repositório | UF | Portaria | Publicação |
 |---|---|:---:|:---:|:---:|
@@ -51,7 +52,7 @@ Homologações localizadas na página de portarias da Senatran, verificadas em *
 | Concessionária de Rodovias PRVias S.A. | PRVias | PR | 607 | 03/08/2026 |
 | Concessionária do Sistema Rodoviário Rio-São Paulo S.A. | RioSP | RJ e SP | 612 | 03/08/2026 |
 | Concessionária Ecovias dos Imigrantes S.A. | Ecovias dos Imigrantes | SP | 613 | 03/08/2026 |
-| Concessionária Rodoanel Norte SPE S.A. | Via SP Serra | SP | 615 | 03/08/2026 |
+| Concessionária Rodoanel Norte SPE S.A. | Via SP Serra | SP | 615, revogada; 993 | 03/08/2026; 16/11/2026 |
 | EPR Sul de Minas S.A. | EPR Sul de Minas | MG | 616 | 03/08/2026 |
 | EPR Iguaçu S.A. | EPR Iguaçu | PR | 617 | 03/08/2026 |
 | Concessionária Rodovia dos Tamoios S.A. | Concessionária Tamoios | SP | 618 | 04/08/2026 |
@@ -61,8 +62,9 @@ Homologações localizadas na página de portarias da Senatran, verificadas em *
 | Companhia de Concessões Rodoviárias do Novo Litoral de São Paulo | Concessionária Novo Litoral | SP | 638 | 07/08/2026 |
 | Concessionária Rota Agro MT-GO S.A. | Rota Agro MT-GO (Way-364) | MT e GO | 640 | 10/08/2026 |
 | Concessionaria de Rodovias Rota dos Grãos S/A. | Rota dos Grãos | MT | 738 | 18/09/2026 |
+| Elovias S.A. | Elovias | MG | 883 | 23/10/2026 |
 
-**Quatorze homologações em onze dias**, entre julho e agosto de 2026, e uma décima quinta em setembro, a da Rota dos Grãos, publicada no Diário Oficial de 18 de setembro. Os nomes na coluna da esquerda são as razões sociais como aparecem nas portarias, que nem sempre coincidem com o nome comercial pelo qual a concessionária é conhecida. É por isso que a segunda coluna existe.
+**Quatorze homologações em onze dias**, entre julho e agosto de 2026, uma décima quinta em setembro, a da Rota dos Grãos, publicada no Diário Oficial de 18 de setembro, e uma décima sexta em outubro, a da Elovias, publicada em 23 de outubro, antes de o pórtico da BR-040 começar a cobrar. Os nomes na coluna da esquerda são as razões sociais como aparecem nas portarias, que nem sempre coincidem com o nome comercial pelo qual a concessionária é conhecida. É por isso que a segunda coluna existe.
 
 O dado bruto, com CNPJ de cada uma, está em [`dados/homologacao-senatran-free-flow.csv`](../dados/homologacao-senatran-free-flow.csv).
 
@@ -70,7 +72,7 @@ O dado bruto, com CNPJ de cada uma, está em [`dados/homologacao-senatran-free-f
 
 ## Homologação não é início de cobrança
 
-O melhor exemplo está na própria tabela. A **Ecovias dos Imigrantes teve o sistema homologado em 3 de agosto de 2026** e, mesmo assim, **os pórticos do Sistema Anchieta-Imigrantes não cobram tarifa**. A cobrança estava prevista para 1º de agosto e foi adiada pelo Governo de São Paulo, após a decisão de reposicionar um dos pórticos da Rodovia dos Imigrantes. Não há nova data divulgada.
+O melhor exemplo está na própria tabela. A **Ecovias dos Imigrantes teve o sistema homologado em 3 de agosto de 2026** e, mesmo assim, **os pórticos do Sistema Anchieta-Imigrantes só começaram a cobrar em 1º de dezembro de 2026**, quatro meses depois. A cobrança estava prevista para 1º de agosto e foi adiada pelo Governo de São Paulo, após a decisão de reposicionar um dos pórticos da Rodovia dos Imigrantes; o início dependeu de autorização da ARTESP, que veio em 27 de novembro.
 
 São duas coisas independentes:
 
@@ -81,6 +83,22 @@ São duas coisas independentes:
 | **Efeito no seu bolso** | Nenhum, isoladamente | Direto |
 
 A consequência prática é forte para a camada anti-golpe: **cobrança apresentada em nome de um trecho que ainda não cobra é fraude**, e a homologação não muda isso. A situação de cada trecho está em [Rodovias com Free Flow no Brasil](../RODOVIAS-COM-FREE-FLOW.md), e o acompanhamento do sistema paulista em [Free Flow no Sistema Anchieta-Imigrantes](../rodovias/free-flow-anchieta-imigrantes.md).
+
+---
+
+## Homologação pode ser revogada?
+
+Pode, e já aconteceu. A **Portaria Senatran nº 982**, de 9 de novembro de 2026, publicada no Diário Oficial de 10 de novembro, **revogou a homologação do Rodoanel Norte**, dada em agosto pela Portaria nº 615. O texto não declara o motivo, e cita apenas o processo administrativo. Seis dias depois, a **Portaria nº 993**, de 13 de novembro, publicada em 16 de novembro, **homologou o sistema de novo**.
+
+| Data | Ato | Efeito |
+|---|---|---|
+| 03/08/2026 | [Portaria nº 615](https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/portarias-2026) | Primeira homologação do sistema da Concessionária Rodoanel Norte SPE S.A. |
+| 10/11/2026 | [Portaria nº 982](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria9822026.pdf) | Revoga a homologação, com vigência na data da publicação |
+| 16/11/2026 | [Portaria nº 993](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria9932026.pdf) | Homologa de novo e exige interoperabilidade contínua com a Senatran |
+
+**O que isso muda para quem passou no Rodoanel Norte nesses seis dias.** A tarifa continua devida, porque a obrigação civil não depende de homologação. O que fica em jogo é a infração: pelo art. 8º, § 2º, da Portaria nº 442/2025, sistema não homologado não serve para caracterizar o art. 209-A. A Portaria nº 993 acrescenta que o envio do histórico de passagens **não convalida, por si, autos de infração**, e preserva as hipóteses em que a infração não se caracteriza. As portarias não dizem, caso a caso, o que acontece com cada auto do período, e quem recebeu multa de passagem entre 10 e 16 de novembro de 2026 tem aí um ponto a levantar na defesa.
+
+**A lição para qualquer trecho:** homologação não é um selo permanente. A situação na data da passagem é a que importa, e a coluna `portaria_senatran` da [base de homologações](../dados/homologacao-senatran-free-flow.csv) registra as duas portarias do Rodoanel Norte.
 
 ---
 
@@ -152,7 +170,13 @@ Não é automático. O que a norma diz é que a infração fica afastada quando 
 <details>
 <summary><strong>Homologado quer dizer que a rodovia já cobra?</strong></summary>
 
-Não. São decisões de órgãos diferentes. A Ecovias dos Imigrantes é o exemplo: sistema homologado em agosto de 2026 e cobrança adiada, sem nova data. Homologação habilita o uso do registro para fins de infração; o início da cobrança depende do poder concedente e da agência reguladora do trecho.
+Não. São decisões de órgãos diferentes. A Ecovias dos Imigrantes é o exemplo: sistema homologado em agosto de 2026 e cobrança iniciada só em 1º de dezembro. Homologação habilita o uso do registro para fins de infração; o início da cobrança depende do poder concedente e da agência reguladora do trecho.
+</details>
+
+<details>
+<summary><strong>O Rodoanel Norte perdeu a homologação do Free Flow?</strong></summary>
+
+Perdeu por seis dias. A Portaria Senatran nº 982 revogou a homologação em 10 de novembro de 2026, e a Portaria nº 993 a restabeleceu em 16 de novembro. A tarifa sempre foi devida; o que a revogação afeta é o uso do registro para a infração do art. 209-A nas passagens daquele intervalo.
 </details>
 
 <details>

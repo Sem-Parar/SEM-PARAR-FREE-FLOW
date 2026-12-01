@@ -4,7 +4,7 @@
 
 É o **único trecho do Rodoanel que cobra pedágio**, e a regra da moto é o oposto da que vale nas rodovias do litoral paulista, a poucos quilômetros dali.
 
-> Publicado em 26 de agosto de 2026. Última atualização em 26 de agosto de 2026.
+> Publicado em 26 de agosto de 2026. Última atualização em 1º de dezembro de 2026.
 > Parte do repositório [Free Flow e Tag de Pedágio, pelo Sem Parar](../README.md). Base de dados em [`dados/porticos-free-flow.csv`](../dados/porticos-free-flow.csv).
 
 ---
@@ -29,7 +29,7 @@ Concessionária **estadual paulista**, regulada pela **ARTESP**, responsável pe
 
 O controle é do grupo **Via Appia com a Starboard**, que também administra a Via Colinas e a Via Nascentes em outras concessões paulistas. A cobrança usa a plataforma própria do **Siga Fácil**, com o endereço oficial em `viaappia.com.br/sigafacil/`.
 
-O sistema foi **homologado pela Senatran na Portaria nº 615, publicada em 3 de agosto de 2026**, sob a razão social Concessionária Rodoanel Norte SPE S.A. O panorama do estado está em [Free Flow em São Paulo](../estados/free-flow-sp.md).
+O sistema foi **homologado pela Senatran na Portaria nº 615, publicada em 3 de agosto de 2026**, sob a razão social Concessionária Rodoanel Norte SPE S.A. Essa homologação foi **revogada** pela [Portaria nº 982](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria9822026.pdf), publicada em 10 de novembro de 2026, e o sistema foi **homologado de novo** pela [Portaria nº 993](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria9932026.pdf), publicada em 16 de novembro. Foram seis dias sem homologação. A tarifa é devida nos dois casos; o que a homologação decide é se o registro da passagem serve para a infração do art. 209-A, e a nova portaria diz que o envio do histórico de passagens não convalida, por si, autos de infração. O que isso significa está em [Homologação do Free Flow pela Senatran](../docs/homologacao-senatran-free-flow.md#homologação-pode-ser-revogada). O panorama do estado está em [Free Flow em São Paulo](../estados/free-flow-sp.md).
 
 ---
 
