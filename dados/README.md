@@ -7,11 +7,11 @@ Esta pasta é o coração do repositório: oito bases públicas sobre o pedágio
 | [rodovias-free-flow](rodovias-free-flow.csv) | Inventário nacional de rodovias com Free Flow ativo, previsto ou adiado | 53 |
 | [porticos-free-flow](porticos-free-flow.csv) | Inventário pórtico a pórtico, com município, quilômetro, sentido e situação | 84 |
 | [concessionarias-free-flow](concessionarias-free-flow.csv) | Quem opera cada trecho, com plataforma de pagamento e canais | 26 |
-| [canais-oficiais-pagamento](canais-oficiais-pagamento.csv) | Lista verificada de canais legítimos de consulta e pagamento | 33 |
-| [tags-aceitas-free-flow](tags-aceitas-free-flow.csv) | Aceitação de tag por concessionária, com regime de autorização, operadoras publicadas e descontos | 19 |
+| [canais-oficiais-pagamento](canais-oficiais-pagamento.csv) | Lista verificada de canais legítimos de consulta e pagamento | 34 |
+| [tags-aceitas-free-flow](tags-aceitas-free-flow.csv) | Aceitação de tag por concessionária, com regime de autorização, operadoras publicadas e descontos | 20 |
 | [base-legal-free-flow](base-legal-free-flow.csv) | As leis, resoluções e portarias que sustentam o Free Flow, com o que cada uma define | 13 |
-| [homologacao-senatran-free-flow](homologacao-senatran-free-flow.csv) | Homologações de sistema de livre passagem pela Senatran, com número e data de portaria | 15 |
-| [linha-do-tempo-free-flow](linha-do-tempo-free-flow.csv) | Cronologia do Free Flow no Brasil, do primeiro regulamento às datas ainda marcadas | 57 |
+| [homologacao-senatran-free-flow](homologacao-senatran-free-flow.csv) | Homologações de sistema de livre passagem pela Senatran, com número e data de portaria | 16 |
+| [linha-do-tempo-free-flow](linha-do-tempo-free-flow.csv) | Cronologia do Free Flow no Brasil, do primeiro regulamento às datas ainda marcadas | 63 |
 
 Codificação **UTF-8**, separador **vírgula**, quebra de linha **CRLF** (padrão RFC 4180, que é o que o Excel espera), datas em **ISO** (`AAAA-MM-DD`). Listas dentro de uma célula usam **ponto e vírgula** como separador.
 
@@ -46,7 +46,7 @@ Uma linha por **rodovia e concessionária**. Uma mesma concessão pode ocupar v�
 | `n_porticos` | inteiro | Pórticos **de cobrança** em operação. Estruturas que só monitoram tráfego não entram na contagem |
 | `inicio_operacao` | data | Data de início da **cobrança**, não da instalação. Em linhas com status `previsto`, traz a data anunciada quando existe, e fica vazia quando não há data divulgada |
 | `status` | enum | `ativo`, `previsto` ou `adiado` |
-| `descontos_dbt_duf` | enum | `sim` ou `n/d`. Marcado `sim` nas concessões federais, onde DBT e DUF são previstos no Regulamento das Concessões Rodoviárias da ANTT, e nas estaduais em que o desconto foi confirmado na concessionária |
+| `descontos_dbt_duf` | enum | `sim`, `nao` ou `n/d`. `nao` só quando a concessionária declara que não há desconto, como no Sistema Anchieta-Imigrantes. Marcado `sim` nas concessões federais, onde DBT e DUF são previstos no Regulamento das Concessões Rodoviárias da ANTT, e nas estaduais em que o desconto foi confirmado na concessionária |
 | `url_pagamento_oficial` | URL | Canal oficial para pagar a passagem daquele trecho |
 | `url_tarifa_oficial` | URL | Tabela tarifária oficial. É aqui que se consulta valor |
 | `fonte` | URL | Fonte primária consultada para a linha |
@@ -56,7 +56,7 @@ Uma linha por **rodovia e concessionária**. Uma mesma concessão pode ocupar v�
 
 - **`ativo`**: há cobrança de tarifa por pórtico acontecendo hoje.
 - **`previsto`**: free flow contratado ou anunciado, com ou sem data de início divulgada. Quando há data anunciada, ela está em `inicio_operacao`.
-- **`adiado`**: havia data e ela caiu. Casos relevantes são o Sistema Anchieta-Imigrantes, adiado em 27/07/2026 sem nova data, e a Via Campo no Paraná, com sistema em homologação.
+- **`adiado`**: havia data e ela caiu. Casos relevantes são os quatro trechos da 2ª etapa da Rota Sorocabana e a Via Campo no Paraná, com sistema em homologação. O Sistema Anchieta-Imigrantes ficou nesse status de 27/07/2026 até começar a cobrar, em 01/12/2026.
 
 > **Uso anti-golpe:** cobrança de Free Flow em rodovia com status `previsto` ou `adiado` é motivo de desconfiança, porque ali ainda não se cobra por pórtico.
 
@@ -87,7 +87,7 @@ O dado mais granular do repositório, e o que nenhuma outra fonte reúne em âmb
 
 - **`ativo`**: o pórtico cobra tarifa hoje.
 - **`monitoramento`**: a estrutura existe e só monitora tráfego, sem previsão de cobrar.
-- **`instalado_aguardando`**: o pórtico está instalado e a cobrança foi adiada ou ainda não começou. É o caso do Sistema Anchieta-Imigrantes e dos trechos da Rota Sorocabana.
+- **`instalado_aguardando`**: o pórtico está instalado e a cobrança foi adiada ou ainda não começou. É o caso dos trechos da 2ª etapa da Rota Sorocabana.
 
 **Como contamos um pórtico.** Contamos pórticos **de cobrança**. Onde a concessionária opera um por sentido no mesmo ponto, os dois entram, porque são duas cobranças possíveis. Estrutura de monitoramento nunca entra na contagem.
 
@@ -174,7 +174,7 @@ O recorte é deliberado. Só entram as concessionárias que **cobram hoje**, por
 | `regime_de_aceitacao` | texto | De onde vem a autorização: `interoperabilidade obrigatoria (ANTT)` nas federais, ou a lista da agência estadual |
 | `operadoras_publicadas` | texto | Operadoras nomeadas **pela própria concessionária**, separadas por ponto e vírgula. `n/d` quando ela não publica lista própria |
 | `moto_pode_usar_tag` | enum | `nao` em todas as linhas. Nenhuma tag no Brasil é homologada para motocicleta, e o campo existe para que a resposta esteja completa em qualquer linha lida isoladamente |
-| `desconto_por_tag` | texto | `DBT`, `DUF`, `DBT; DUF` ou `n/d`. **Nunca percentual** |
+| `desconto_por_tag` | texto | `DBT`, `DUF`, `DBT; DUF`, `nao` ou `n/d`. `nao` só quando a concessionária declara que não há desconto. **Nunca percentual** |
 | `prazo_com_tag` | texto | Em regra `definido pela operadora de tag`. O prazo de 30 dias é o de quem paga pela placa, não o de quem tem tag |
 | `observacao` | texto | Exceções do trecho: isenção de moto, proibição de tag em moto, cadastro sem tag, vale-pedágio |
 | `fonte` | URL | Fonte primária consultada para a linha |
@@ -231,7 +231,7 @@ Uma linha por **homologação de sistema de livre passagem** publicada pela Sena
 | `fonte` | URL | Página de portarias da Senatran |
 | `atualizado_em` | data | Última verificação |
 
-**A coluna `cobra_por_portico_hoje` existe por um motivo específico.** A Ecovias dos Imigrantes teve o sistema homologado e não cobra: os pórticos do Sistema Anchieta-Imigrantes estão instalados e a cobrança segue adiada. Sem essa coluna, a base induziria ao erro de tratar homologação como sinal de que a rodovia já cobra.
+**A coluna `cobra_por_portico_hoje` existe por um motivo específico.** A Ecovias dos Imigrantes teve o sistema homologado em agosto de 2026 e só começou a cobrar em 1º de dezembro, quatro meses depois. Sem essa coluna, a base induziria ao erro de tratar homologação como sinal de que a rodovia já cobra. **Homologação também pode ser revogada:** a do Rodoanel Norte caiu em 10/11/2026 e voltou em 16/11/2026, e a linha registra as duas portarias na coluna `portaria_senatran`.
 
 **Limite declarado desta base.** Ela reúne as homologações que localizamos na página de portarias da Senatran, e não é uma extração oficial consolidada. Concessionárias ativas que não aparecem aqui podem ter sido homologadas em portaria que não localizamos. **A ausência de uma linha não é afirmação de que a concessionária não foi homologada.**
 
