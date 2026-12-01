@@ -10,6 +10,34 @@ Todas as mudanças relevantes deste repositório são registradas aqui. O format
 
 ---
 
+## [0.18.0], 2026-12-01
+
+O Sistema Anchieta-Imigrantes começou a cobrar. O total nacional vai de 105 para **109 pórticos de cobrança**, em **36 rodovias**, **20 concessionárias** e os mesmos **8 estados**. São Paulo vai de 38 para 42 pórticos, e a lista por município, de 66 para 67 cidades.
+
+### Adicionado
+
+- **Sistema Anchieta-Imigrantes, da Ecovias dos Imigrantes:** de `adiado` para `ativo`. Quatro pórticos cobram desde 0h de 01/12/2026: dois no km 33 da SP-150, um por sentido, um no km 29 da SP-160, sentido litoral, e um no km 37,3, sentido capital. A ARTESP autorizou o início em reunião do Conselho Diretor de 27/11/2026, e a confirmação veio da página da concessionária e do portal Siga Fácil, atualizado depois da 0h. Mudou em [`dados/porticos-free-flow.csv`](dados/porticos-free-flow.csv), [`dados/rodovias-free-flow.csv`](dados/rodovias-free-flow.csv) e [`dados/concessionarias-free-flow.csv`](dados/concessionarias-free-flow.csv), com linha nova em [`dados/tags-aceitas-free-flow.csv`](dados/tags-aceitas-free-flow.csv) e em [`dados/canais-oficiais-pagamento.csv`](dados/canais-oficiais-pagamento.csv).
+- **[Free Flow no Sistema Anchieta-Imigrantes](rodovias/free-flow-anchieta-imigrantes.md) reescrita** para o sistema em operação: onde ficam os pórticos, o que mudou na tarifa, como pagar sem tag, a isenção da subida para quem desceu pelas praças entre 15 e 30/11/2026 (válida até 28/02/2027) e a resposta da concessionária de que não há desconto para usuário frequente. Os títulos de seção viraram perguntas.
+- **Homologação da Elovias**, pela Portaria Senatran nº 883, publicada em 23/10/2026, que a revisão anterior não tinha localizado. A base de homologações vai de 15 para 16 linhas, e [Free Flow em Minas Gerais](estados/free-flow-mg.md) passou a citá-la.
+- **Revogação e nova homologação do Rodoanel Norte:** Portaria Senatran nº 982 (10/11/2026) e Portaria nº 993 (16/11/2026). Entrou em [Homologação do Free Flow pela Senatran](docs/homologacao-senatran-free-flow.md), com a seção nova "Homologação pode ser revogada?" e uma pergunta frequente, e em [Free Flow no Rodoanel Norte](concessionarias/free-flow-rodoanel-norte.md).
+- **Seis marcos novos** em [`dados/linha-do-tempo-free-flow.csv`](dados/linha-do-tempo-free-flow.csv), que vai de 57 para 63 linhas, e **quatro notas datadas** em [Novidades](docs/novidades.md): 1º de dezembro (Anchieta-Imigrantes), 30 de novembro (Colina), 10 a 16 de novembro (Rodoanel Norte) e 23 de outubro (Elovias).
+- **Valor `nao`** nas colunas `descontos_dbt_duf` e `desconto_por_tag`, para quando a própria concessionária declara que não há desconto. Está no [dicionário de dados](dados/README.md).
+
+### Alterado
+
+- **Colina, na SP-326:** a ARTESP autorizou o início em 01/12/2026 pela Deliberação nº 927, com um pórtico por sentido nos km 407+300 e 407+600. Sem fonte posterior ao início que confirme a cobrança, o ponto segue `anunciado` e fora da contagem.
+- **A estimativa da Ecovias para 14/12/2026** deixou de ser data futura na linha do tempo e virou o registro do anúncio de 04/11/2026, já superado pelo início real.
+- **Números de capa** atualizados no README, em [O que é Free Flow](O-QUE-E-FREE-FLOW.md), [Rodovias com Free Flow](RODOVIAS-COM-FREE-FLOW.md), [Concessionárias com Free Flow](CONCESSIONARIAS-FREE-FLOW.md), [Free Flow por município](FREE-FLOW-POR-MUNICIPIO.md), [Free Flow em São Paulo](estados/free-flow-sp.md), [Free Flow da Ecovias](concessionarias/free-flow-ecovias.md), [Free Flow da Motiva](concessionarias/free-flow-motiva-ccr.md), [Free Flow no Rio de Janeiro](estados/free-flow-rj.md), [Quais tags funcionam no Free Flow](docs/tags-aceitas-no-free-flow.md), [História](docs/historia-do-free-flow-no-brasil.md), [Metodologia](docs/metodologia-e-fontes.md) e [Golpe do falso pedágio](docs/golpe-do-falso-pedagio.md). Pelo critério da ANTT, a conversão vai de 94 para 98.
+- **EcoRodovias passa de 6 para 10 pórticos**, e a frase sobre concentração passou a dizer que os quatro maiores grupos, e não mais os três, somam mais da metade.
+- **Títulos de seção mudaram, e com eles as âncoras:** um em [Free Flow da Ecovias](concessionarias/free-flow-ecovias.md) e quase todos em [Free Flow no Sistema Anchieta-Imigrantes](rodovias/free-flow-anchieta-imigrantes.md). Os índices foram atualizados, e nenhuma outra página apontava para as âncoras antigas.
+
+### Corrigido
+
+- **Contagem de canais oficiais:** o README dizia 30, e Concessionárias e Golpe do falso pedágio diziam 29, enquanto a base tinha 33. Agora todas dizem 34, o número da base com a linha nova.
+- **Homologações no README:** a descrição falava em quatorze, e a base já tinha quinze. Agora diz dezesseis.
+
+---
+
 ## [0.17.0], 2026-11-17
 
 A BR-040 começou a cobrar e a janela de regularização do CONTRAN terminou. O total nacional vai de 104 para **105 pórticos de cobrança**, em **34 rodovias**, **19 concessionárias** e os mesmos **8 estados**. Minas Gerais vai de 8 para 9 pórticos, e a lista por município, de 65 para 66 cidades.
